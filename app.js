@@ -215,6 +215,15 @@
     const cleanId = cleanVimeoId(vimeoId);
     if (videoModalTitle) videoModalTitle.textContent = title || 'Project Showcase — Shivam Yadav';
     if (videoModalCat) videoModalCat.textContent = category || 'ELVOVE MEDIA';
+
+    // Match gradient box palette to active category
+    const catLower = (category || '').toLowerCase();
+    let cardRgb = '124, 58, 255'; // electric violet default
+    if (catLower.includes('motion')) cardRgb = '246, 101, 21'; // warm flame
+    else if (catLower.includes('fizmaa')) cardRgb = '236, 72, 153'; // neon pink
+    else if (catLower.includes('ripple')) cardRgb = '49, 168, 255'; // cyan wave
+    videoModal.style.setProperty('--card-rgb', cardRgb);
+
     videoModalFrame.innerHTML =
       '<iframe src="https://player.vimeo.com/video/' +
       encodeURIComponent(cleanId) +
@@ -225,6 +234,20 @@
   };
 
   if (videoModal) {
+    // Dynamic interactive aura spotlight follows cursor across the dotted gradient surface
+    videoModal.addEventListener('pointermove', function (e) {
+      const rect = videoModal.getBoundingClientRect();
+      const px = Math.max(0, Math.min(1, (e.clientX - rect.left) / rect.width));
+      const py = Math.max(0, Math.min(1, (e.clientY - rect.top) / rect.height));
+      videoModal.style.setProperty('--aura-x', (px * 100).toFixed(1) + '%');
+      videoModal.style.setProperty('--aura-y', (py * 100).toFixed(1) + '%');
+    }, { passive: true });
+
+    videoModal.addEventListener('pointerleave', function () {
+      videoModal.style.setProperty('--aura-x', '50%');
+      videoModal.style.setProperty('--aura-y', '80%');
+    });
+
     videoModal.addEventListener('close', function () {
       if (videoModalFrame) videoModalFrame.innerHTML = '';
       videoModal.returnValue = '';
