@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+        xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://shivamz.me/</loc>
     <lastmod>2026-11-30</lastmod>
@@ -8,15 +9,27 @@
     <priority>1.0</priority>
     <image:image>
       <image:loc>https://shivamz.me/shivam-yadav-video-editor.jpg</image:loc>
-      <image:title>Shivam Yadav (Shivamz) — Video Editor &amp; Motion Designer, Founder of Elvove Media</image:title>
-      <image:caption>Official portrait of Shivam Yadav (Shivamz / @shivamz.ae), video editor and founder of Elvove Media.</image:caption>
+      <image:title>Shivam Yadav (Shivamz) — Video Editor &amp; Shivam Motion Graphics, Founder of Elvove Media</image:title>
+      <image:caption>Official portrait of Shivam Yadav Video Editor (Shivam Motion Graphics / @shivamz.ae), founder of Elvove Media.</image:caption>
     </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://shivamz.me/shivam-yadav-video-editor.jpg</video:thumbnail_loc>
+      <video:title>Showreel — Shivam Yadav Video Editor &amp; Shivam Motion Graphics</video:title>
+      <video:description>Official video editing and motion graphics showreel by Shivam Yadav (founder of Elvove Media).</video:description>
+      <video:player_loc>https://player.vimeo.com/video/1251305348</video:player_loc>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:uploader info="https://shivamz.me/">Shivam Yadav</video:uploader>
+    </video:video>
   </url>
   <url>
     <loc>https://shivamz.me/work.html</loc>
     <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://shivamz.me/shivam-yadav-video-editor.jpg</image:loc>
+      <image:title>Shivam Yadav Video Editor — Selected Work &amp; Shivam Motion Graphics</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://shivamz.me/about.html</loc>
@@ -25,7 +38,7 @@
     <priority>0.9</priority>
     <image:image>
       <image:loc>https://shivamz.me/shivam-yadav-video-editor.jpg</image:loc>
-      <image:title>About Shivam Yadav — Video Editor &amp; Founder of Elvove Media</image:title>
+      <image:title>About Shivam Yadav — Video Editor &amp; Shivam Motion Graphics, Founder of Elvove Media</image:title>
     </image:image>
   </url>
   <url>
