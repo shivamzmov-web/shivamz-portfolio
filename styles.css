@@ -1632,16 +1632,16 @@ dialog#videoModal::before {
 .modal-cat-badge {
   display: inline-flex;
   align-items: center;
-  gap: 6px;
+  gap: 7px;
   font-family: var(--font-mono);
   font-size: 10.5px;
-  font-weight: 700;
+  font-weight: 600;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  color: #d2f84c;
-  background: rgba(210, 248, 76, 0.12);
-  border: 1px solid rgba(210, 248, 76, 0.32);
-  padding: 3px 10px;
+  color: rgba(255, 255, 255, 0.82);
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  padding: 3px 11px;
   border-radius: var(--radius-pill);
   width: fit-content;
 }
@@ -1651,14 +1651,14 @@ dialog#videoModal::before {
   width: 5px;
   height: 5px;
   border-radius: 50%;
-  background: #d2f84c;
-  box-shadow: 0 0 6px #d2f84c;
+  background: #ffffff;
+  box-shadow: 0 0 7px rgba(255, 255, 255, 0.85);
   animation: modalDotPulse 2s ease-in-out infinite;
 }
 
 @keyframes modalDotPulse {
-  0%, 100% { opacity: 0.6; }
-  50% { opacity: 1; transform: scale(1.2); }
+  0%, 100% { opacity: 0.55; }
+  50% { opacity: 1; transform: scale(1.18); }
 }
 
 .modal-title-group h2 {
