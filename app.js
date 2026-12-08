@@ -79,12 +79,12 @@
   }
 
   // 0b. Directional Cross-Document Page Transitions + Smooth Studio Curtain Fallback
-  const pageOrder = ['index.html', 'work.html', 'services.html', 'about.html', 'contact.html'];
+  const pageOrder = ['index', 'work', 'services', 'about', 'contact'];
   function getPageIndex(urlStr) {
     try {
-      const path = new URL(urlStr, window.location.href).pathname.toLowerCase();
-      const file = path.endsWith('/') ? 'index.html' : path.split('/').pop() || 'index.html';
-      const idx = pageOrder.indexOf(file);
+      const path = new URL(urlStr, window.location.href).pathname.toLowerCase().replace(/\/+$/, '');
+      const slug = (!path || path === '') ? 'index' : (path.split('/').pop() || 'index').replace(/\.html$/, '');
+      const idx = pageOrder.indexOf(slug);
       return idx === -1 ? 0 : idx;
     } catch (_) {
       return 0;
@@ -165,7 +165,7 @@
 
   // 1. Auto-render portfolio grid from videos.js (window.PORTFOLIO_VIDEOS)
   const portfolioGrid = document.getElementById('portfolioGrid');
-  const isWorkPage = window.location.pathname.toLowerCase().includes('work.html');
+  const isWorkPage = /(?:^|\/)work(?:\.html)?\/?$/i.test(window.location.pathname);
 
   if (portfolioGrid && Array.isArray(window.PORTFOLIO_VIDEOS) && window.PORTFOLIO_VIDEOS.length > 0) {
     const videosToRender = isWorkPage

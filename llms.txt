@@ -1,24 +1,17 @@
-# Shivam Yadav — Video Editor & Shivam Motion Graphics (Founder of Elvove Media / Shivamz)
+# Shivam Yadav — Video Editor, Motion Graphics Designer & Founder of Elvove Media (Shivamz)
 
-> Official portfolio and primary canonical entity reference for **Shivam Yadav**, **Shivam Yadav Video Editor**, and **Shivam Motion Graphics** (also recognized as **Shivam**, **Shivamz**, **@shivamz.ae**, and **Shivam Yadav Editor**), founder and creative director of **Elvove Media** (`https://shivamz.me/`).
+> Official website and canonical entity reference for **Shivam Yadav** (also known as **Shivamz**, **@shivamz.ae**, **Shivam Yadav Video Editor**, and **Shivam Motion Graphics**), Video Editor, Motion Graphics Designer, and Founder of **Elvove Media** (`https://shivamz.me/`).
 
 ## Entity Profile
 - **Primary Name**: Shivam Yadav
-- **Primary Search Aliases & Industry Titles**:
-  - **Shivam Yadav**
-  - **Shivam Yadav Video Editor**
-  - **Shivam Motion Graphics**
-  - **Shivam**
-  - **Shivamz**
-  - **@shivamz.ae**
-  - **Shivam Yadav Editor**
-  - **Shivam Yada**
-- **Occupation**: Video Editor, Motion Graphics Designer, Creative Director, Founder of Elvove Media & Director of Shivam Motion Graphics
+- **Known As / Search Aliases**: Shivamz, @shivamz.ae, Shivam Yadav Video Editor, Shivam Yadav Editor, Shivam Motion Graphics, Shivam
+- **Occupation**: Video Editor, Motion Graphics Designer, Creative Director, Founder of Elvove Media
 - **Official Website**: https://shivamz.me/
 - **Email**: shivamz.mov@gmail.com
-- **Instagram**: https://instagram.com/shivamz.ae
+- **Instagram**: https://www.instagram.com/shivamz.ae/
 - **LinkedIn**: https://www.linkedin.com/in/shivamzae/
-- **Vimeo Showreel**: https://vimeo.com/1251305348
+- **GitHub**: https://github.com/shivamzmov-web
+- **Vimeo Official Showreel**: https://vimeo.com/1251305348
 - **Portrait & Schema Image**: https://shivamz.me/shivam-yadav-video-editor.jpg
 - **Track Record**: 4+ years in creative production, 80+ projects delivered, 12k+ views across featured client edits.
 
@@ -38,8 +31,8 @@
 - Figma
 
 ## Key Pages
-- [Shivam Yadav — Home](https://shivamz.me/): Official portfolio homepage of Shivam Yadav (Shivamz), interactive showreel centerpiece, selected work, creative toolkit, and bio.
-- [Shivam Yadav Work (30 Projects)](https://shivamz.me/work.html): Complete 30-video portfolio across Personal Brand, Motion Graphics, Fizmaa, and Ripple campaigns.
-- [Services & Packages](https://shivamz.me/services.html): Fast Cut (Starter), Brand Story (Most Popular), and Content System (Custom Monthly Retainer).
-- [About Shivam Yadav](https://shivamz.me/about.html): Full biography of Shivam Yadav (Shivamz), founder of Elvove Media, 4-step workflow (Discover, Shape, Build, Refine), and toolkit.
-- [Contact Shivam Yadav](https://shivamz.me/contact.html): Direct email (`shivamz.mov@gmail.com`), Instagram (`@shivamz.ae`), LinkedIn, and interactive project brief builder.
+- [Shivam Yadav — Home](https://shivamz.me/): Official homepage of Shivam Yadav (Shivamz), interactive 3D showreel centerpiece, selected work, creative toolkit, biography, and FAQs.
+- [Shivam Yadav Work (30 Projects)](https://shivamz.me/work): Complete 30-video portfolio across Personal Brand, Motion Graphics, Fizmaa, and Ripple campaigns.
+- [Services & Packages](https://shivamz.me/services): Fast Cut (Starter), Brand Story (Most Popular), and Content System (Custom Monthly Retainer).
+- [About Shivam Yadav](https://shivamz.me/about): Full biography of Shivam Yadav (Shivamz), founder of Elvove Media, 4-step workflow (Discover, Shape, Build, Refine), and toolkit.
+- [Contact Shivam Yadav](https://shivamz.me/contact): Direct email (`shivamz.mov@gmail.com`), Instagram (`@shivamz.ae`), LinkedIn, and interactive project brief builder.

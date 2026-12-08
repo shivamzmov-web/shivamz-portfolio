@@ -1,0 +1,16 @@
+{
+  "name": "Shivam Yadav — Video Editor & Motion Graphics (Shivamz)",
+  "short_name": "Shivam Yadav",
+  "description": "Official portfolio of Shivam Yadav (Shivamz) — Video Editor, Motion Graphics Designer & Founder of Elvove Media.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#020205",
+  "theme_color": "#020205",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
