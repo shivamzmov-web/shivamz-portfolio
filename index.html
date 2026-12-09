@@ -40,9 +40,9 @@
   <link rel="manifest" href="site.webmanifest">
   <link rel="preconnect" href="https://api.fontshare.com" crossorigin>
   <link href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700,900&amp;display=swap" rel="stylesheet">
-  <script>
-    (function(){try{var t=localStorage.getItem('shivam_theme');var d=t?t==='dark':window.matchMedia('(prefers-color-scheme: dark)').matches;if(d){document.documentElement.classList.add('dark');document.documentElement.style.colorScheme='dark';}}catch(e){}})();
-  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 
   <!-- Schema.org JSON-LD Structured Data (@graph) — Google Knowledge Graph & ProfilePage Entity Specification -->
@@ -58,7 +58,7 @@
         "description": "Official profile and portfolio of Shivam Yadav (Shivamz), Video Editor, Motion Graphics Designer, and Founder of Elvove Media.",
         "inLanguage": "en-US",
         "dateCreated": "2024-01-01T00:00:00+05:30",
-        "dateModified": "2026-12-09T00:00:00+05:30",
+        "dateModified": "2026-12-08T00:00:00+05:30",
         "isPartOf": {
           "@id": "https://shivamz.me/#website"
         },
@@ -243,744 +243,347 @@
 </head>
 <body>
 
-  <!-- 1. DZ!NR SIGNATURE PRELOADER (! MARK UPWARD FILL + 0-100 COUNTER) -->
-  <div class="dz-loader" id="dzLoader" aria-hidden="true">
-    <div class="dz-loader-mark">
-      <div class="dz-loader-ghost">
-        <svg viewBox="0 0 76 343" fill="none">
-          <path d="M75.1 280.6H0V342.5H75.1V280.6Z" fill="currentColor"/>
-          <path d="M19.4 251.5L4.3 106.6V0H70.8V106.6L55.7 251.5H19.4Z" fill="currentColor"/>
-        </svg>
-      </div>
-      <div class="dz-loader-fill" id="dzLoaderFill">
-        <svg viewBox="0 0 76 343" fill="none">
-          <path d="M75.1 280.6H0V342.5H75.1V280.6Z" fill="currentColor"/>
-          <path d="M19.4 251.5L4.3 106.6V0H70.8V106.6L55.7 251.5H19.4Z" fill="currentColor"/>
-        </svg>
-      </div>
+  <!-- EXACT SHIVAMZ.NETLIFY.APP INTRO ANIMATION (WITH STUDIO COLORS + DOT GRID) -->
+  <div class="site-loader" id="siteLoader" aria-hidden="true">
+    <div class="loader-aura" aria-hidden="true"></div>
+    <div class="loader-inner">
+      <div class="loader-name" aria-hidden="true"><span>S</span><span>H</span><span>I</span><span>V</span><span>A</span><span>M</span></div>
+      <div class="loader-meta"><span>PORTFOLIO / 2026</span><span id="loaderPercent">00%</span></div>
+      <div class="loader-progress"><span id="loaderBar"></span></div>
     </div>
-    <div class="dz-loader-counter" id="dzLoaderCounter">0</div>
   </div>
 
-  <!-- 2. STICKY TOP BAR (ALWAYS ON MOBILE, REVEALS ON SCROLL ON DESKTOP) -->
-  <div class="dz-sticky-nav" id="dzStickyNav">
-    <a class="dz-brand-mini" href="/" aria-label="Shivam Yadav (SH!VAM) — Home">
-      <svg viewBox="0 0 1465 305" fill="currentColor" aria-hidden="true">
-        <path d="M120 0C179 0 222 31 227 89H165C161 62 144 48 117 48C89 48 70 61 70 82C70 101 85 111 118 119L153 127C206 139 234 166 234 214C234 271 189 305 119 305C51 305 6 271 2 209H65C69 240 89 257 122 257C153 257 172 242 172 220C172 199 157 188 122 180L86 171C35 159 8 133 8 87C8 33 52 0 120 0Z"/>
-        <path d="M270 303V2H333V123H435V2H498V303H435V179H333V303H270Z"/>
-        <path d="M538 249H608V303H538V249Z" fill="var(--primary)"/>
-        <path d="M555 224L542 95V2H604V95L591 224H555Z" fill="var(--primary)"/>
-        <path d="M638 2H705L768 228L831 2H898L804 303H732L638 2Z"/>
-        <path fill-rule="evenodd" clip-rule="evenodd" d="M982 2H1054L1148 303H1081L1062 240H974L955 303H888L982 2ZM1018 74L989 186H1047L1018 74Z"/>
-        <path d="M1172 303V2H1250L1316 196L1382 2H1460V303H1399V108L1339 282H1293L1233 108V303H1172Z"/>
-      </svg>
-    </a>
-    <button type="button" class="dz-menu-btn" data-menu-open aria-label="Open Navigation Menu">
-      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
-        <line x1="3" y1="8" x2="21" y2="8"/>
-        <line x1="3" y1="16" x2="21" y2="16"/>
-      </svg>
-    </button>
-  </div>
-
-  <!-- 3. FULLSCREEN #FF3503 VERMILION MENU CURTAIN -->
-  <aside class="dz-menu-overlay" id="dzMenuOverlay" aria-hidden="true" aria-label="Fullscreen Menu">
-    <div class="dz-menu-top">
-      <a class="dz-brand-mini" href="/" aria-label="Shivam Yadav — Home">
-        <svg viewBox="0 0 1465 305" fill="currentColor" aria-hidden="true">
-          <path d="M120 0C179 0 222 31 227 89H165C161 62 144 48 117 48C89 48 70 61 70 82C70 101 85 111 118 119L153 127C206 139 234 166 234 214C234 271 189 305 119 305C51 305 6 271 2 209H65C69 240 89 257 122 257C153 257 172 242 172 220C172 199 157 188 122 180L86 171C35 159 8 133 8 87C8 33 52 0 120 0Z"/>
-          <path d="M270 303V2H333V123H435V2H498V303H435V179H333V303H270Z"/>
-          <path d="M538 249H608V303H538V249Z"/>
-          <path d="M555 224L542 95V2H604V95L591 224H555Z"/>
-          <path d="M638 2H705L768 228L831 2H898L804 303H732L638 2Z"/>
-          <path fill-rule="evenodd" clip-rule="evenodd" d="M982 2H1054L1148 303H1081L1062 240H974L955 303H888L982 2ZM1018 74L989 186H1047L1018 74Z"/>
-          <path d="M1172 303V2H1250L1316 196L1382 2H1460V303H1399V108L1339 282H1293L1233 108V303H1172Z"/>
-        </svg>
-      </a>
-      <button type="button" class="dz-menu-close" data-menu-close aria-label="Close Navigation Menu">
-        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
-          <path d="M18 6 6 18"/><path d="m6 6 12 12"/>
-        </svg>
-      </button>
-    </div>
-
-    <ul class="dz-menu-links">
-      <li class="dz-menu-link"><a class="is-active" href="/">HOME</a></li>
-      <li class="dz-menu-link"><a href="/work">WORK</a></li>
-      <li class="dz-menu-link"><a href="/services">SERVICES</a></li>
-      <li class="dz-menu-link"><a href="/about">ABOUT</a></li>
-      <li class="dz-menu-link"><a href="/contact">CONTACT</a></li>
-    </ul>
-
-    <div class="dz-menu-bottom">
-      <button type="button" class="dz-uline" data-vimeo-id="1251305348" data-video-title="Official Showreel — Shivam Yadav" data-video-cat="OFFICIAL SHOWREEL">▶ Play Showreel (2026)</button>
-      <div class="dz-menu-socials">
-        <a class="dz-uline" href="https://www.instagram.com/shivamz.ae/" target="_blank" rel="noopener noreferrer">Instagram</a>
-        <a class="dz-uline" href="https://www.linkedin.com/in/shivamzae/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-        <a class="dz-uline" href="mailto:shivamz.mov@gmail.com">Email</a>
+  <!-- HEADER -->
+  <header class="site-header">
+    <nav class="nav-bar wrap" aria-label="Primary Navigation">
+      <a class="brand-logo" href="/" aria-label="Shivam Yadav (Shivamz) — Home">shivam<span class="brand-dot-accent">.</span></a>
+      <div class="nav-links">
+        <a class="active" href="/">Home</a>
+        <a href="/work">Work</a>
+        <a href="/services">Services</a>
+        <a href="/about#process">Process</a>
+        <a href="/about#tools">Toolkit</a>
+        <a href="/about">About</a>
+        <a href="/contact">Contact</a>
       </div>
-    </div>
-  </aside>
-
-  <!-- 4. FLOATING BOTTOM-RIGHT SHOWREEL PILL & SUN/MOON THEME TOGGLE -->
-  <div class="dz-float-controls">
-    <button type="button" class="dz-float-pill" data-vimeo-id="1251305348" data-video-title="Official Showreel — Shivam Yadav" data-video-cat="OFFICIAL SHOWREEL" aria-label="Play Official Showreel">
-      <span class="dz-eq-bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
-      <span>Showreel</span>
-    </button>
-    <button type="button" class="dz-theme-btn" data-theme-toggle aria-label="Toggle Light and Dark Theme">
-      <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-        <circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/>
-      </svg>
-      <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-        <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/>
-      </svg>
-    </button>
-  </div>
-
-  <!-- 5. DESKTOP 5-ZONE SWISS EDITORIAL HEADER -->
-  <header class="dz-header">
-    <div class="dz-header-left">
-      <a class="dz-brand-mini" href="/" aria-label="Shivam Yadav (Shivamz) — Home">
-        <svg viewBox="0 0 1465 305" fill="currentColor" aria-hidden="true">
-          <path d="M120 0C179 0 222 31 227 89H165C161 62 144 48 117 48C89 48 70 61 70 82C70 101 85 111 118 119L153 127C206 139 234 166 234 214C234 271 189 305 119 305C51 305 6 271 2 209H65C69 240 89 257 122 257C153 257 172 242 172 220C172 199 157 188 122 180L86 171C35 159 8 133 8 87C8 33 52 0 120 0Z"/>
-          <path d="M270 303V2H333V123H435V2H498V303H435V179H333V303H270Z"/>
-          <path d="M538 249H608V303H538V249Z" fill="var(--primary)"/>
-          <path d="M555 224L542 95V2H604V95L591 224H555Z" fill="var(--primary)"/>
-          <path d="M638 2H705L768 228L831 2H898L804 303H732L638 2Z"/>
-          <path fill-rule="evenodd" clip-rule="evenodd" d="M982 2H1054L1148 303H1081L1062 240H974L955 303H888L982 2ZM1018 74L989 186H1047L1018 74Z"/>
-          <path d="M1172 303V2H1250L1316 196L1382 2H1460V303H1399V108L1339 282H1293L1233 108V303H1172Z"/>
-        </svg>
-      </a>
-      <div class="dz-nav-col">
-        <span>Elvove Media Studio</span>
-        <span class="dz-nav-muted">India · Worldwide Remote</span>
-      </div>
-    </div>
-
-    <div class="dz-header-right">
-      <nav class="dz-nav-col" aria-label="Primary Navigation">
-        <a class="dz-uline" href="/work">Work</a>
-        <a class="dz-uline" href="/services">Services</a>
-        <a class="dz-uline" href="/about">About</a>
-      </nav>
-
-      <div class="dz-nav-col">
-        <button type="button" class="dz-uline" data-vimeo-id="1251305348" data-video-title="Official Showreel — Shivam Yadav" data-video-cat="OFFICIAL SHOWREEL">Showreel ↗</button>
-        <a class="dz-uline" href="https://www.instagram.com/shivamz.ae/" target="_blank" rel="noopener noreferrer" rel="me">Instagram</a>
-        <a class="dz-uline" href="https://www.linkedin.com/in/shivamzae/" target="_blank" rel="noopener noreferrer" rel="me">LinkedIn</a>
-      </div>
-
-      <a class="dz-wave-btn" href="/contact">
-        <svg class="dz-wave-svg" viewBox="0 0 200 120" preserveAspectRatio="none" aria-hidden="true">
-          <path d="M0 32C48 6 96 54 148 24C172 10 188 16 200 28V120H0V32Z"/>
-        </svg>
-        <span>
-          Let’s Talk
-          <svg class="dz-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M5 12h14"/><path d="m12 5 7 7-7 7"/>
-          </svg>
-        </span>
-      </a>
-    </div>
+      <a class="nav-cta" href="/contact">Start Project <span>↗</span></a>
+    </nav>
   </header>
 
-  <main>
-    <!-- 6. MONUMENTAL EDGE-TO-EDGE SH!VAM WORDMARK HERO -->
-    <section class="dz-hero dz-px" aria-labelledby="hero-entity-h1">
-      <div class="dz-wordmark-wrap" aria-hidden="true">
-        <svg class="dz-wordmark-svg" viewBox="0 0 1465 305" fill="currentColor">
-          <g class="wm-letter">
-            <path d="M120 0C179 0 222 31 227 89H165C161 62 144 48 117 48C89 48 70 61 70 82C70 101 85 111 118 119L153 127C206 139 234 166 234 214C234 271 189 305 119 305C51 305 6 271 2 209H65C69 240 89 257 122 257C153 257 172 242 172 220C172 199 157 188 122 180L86 171C35 159 8 133 8 87C8 33 52 0 120 0Z"/>
-          </g>
-          <g class="wm-letter">
-            <path d="M270 303V2H333V123H435V2H498V303H435V179H333V303H270Z"/>
-          </g>
-          <g class="wm-letter wm-bang">
-            <path d="M538 249H608V303H538V249Z"/>
-            <path d="M555 224L542 95V2H604V95L591 224H555Z"/>
-          </g>
-          <g class="wm-letter">
-            <path d="M638 2H705L768 228L831 2H898L804 303H732L638 2Z"/>
-          </g>
-          <g class="wm-letter">
-            <path fill-rule="evenodd" clip-rule="evenodd" d="M982 2H1054L1148 303H1081L1062 240H974L955 303H888L982 2ZM1018 74L989 186H1047L1018 74Z"/>
-          </g>
-          <g class="wm-letter">
-            <path d="M1172 303V2H1250L1316 196L1382 2H1460V303H1399V108L1339 282H1293L1233 108V303H1172Z"/>
-          </g>
-        </svg>
-      </div>
+  <main class="wrap">
 
-      <div class="dz-hero-meta">
-        <div class="dz-hero-blurbs">
-          <h1 class="dz-hero-h1" id="hero-entity-h1"><strong>Shivam Yadav</strong> (Shivamz)<br>Video Editor &amp; Motion Graphics</h1>
-          <p>Founder of <strong>Elvove Media</strong><br>High-Retention Visual Storytelling</p>
-          <p>2D / 3D Motion Systems<br>For Creators, Founders &amp; Brands</p>
+    <!-- ======================================================================
+         HERO SECTION (Exact 1:1 Qintara Alignment — Full-Viewport Composition)
+         ====================================================================== -->
+    <section class="hero-card hero-qintara" id="qintaraStage" aria-labelledby="hero-heading">
+      <!-- Background Atmospheric Rays & Full-Bleed Reaching Halftone Hands -->
+      <div class="qintara-backdrop" aria-hidden="true">
+        <div class="hero-stage-rays"></div>
+        <div class="hero-3d-glow"></div>
+
+        <!-- Left Edge: Monochrome Halftone Robotic Hand (true transparent PNG) -->
+        <div class="qintara-hand qintara-hand-left">
+          <img src="hero-hand-left.png" alt="" width="1200" height="896">
         </div>
-        <svg class="dz-down-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <path d="M12 5v14"/><path d="m19 12-7 7-7-7"/>
-        </svg>
-      </div>
-    </section>
 
-    <!-- 7. FULL-BLEED OFFICIAL SHOWREEL STAGE (VIMEO 1251305348) -->
-    <section class="dz-reel-section" aria-label="Shivam Yadav Official Showreel">
-      <div class="dz-reel-stage" role="button" tabindex="0" data-vimeo-id="1251305348" data-video-title="Official Showreel — Shivam Yadav" data-video-cat="OFFICIAL SHOWREEL" aria-label="Play Official Showreel by Shivam Yadav with sound">
-        <img class="dz-reel-poster" src="shivam-yadav-video-editor.jpg" alt="Shivam Yadav (Shivamz) — Video Editor, Motion Graphics Designer and Founder of Elvove Media" width="1536" height="864" fetchpriority="high">
-        <iframe src="https://player.vimeo.com/video/1251305348?background=1&amp;autoplay=1&amp;loop=1&amp;byline=0&amp;title=0&amp;muted=1&amp;dnt=1" allow="autoplay; fullscreen; picture-in-picture" title="Shivam Yadav Official Showreel Background Preview"></iframe>
-        <div class="dz-reel-overlay">
-          <div class="dz-reel-cursor-badge">
-            <span>▶</span>
-            <span>Play Showreel</span>
-          </div>
-          <div class="dz-reel-bottom-meta">
-            <span>SH!VAM · ELVOVE MEDIA SHOWREEL</span>
-            <span>[ 2026 · CLICK FOR SOUND ]</span>
-          </div>
+        <!-- Right Edge: Warm Halftone Human Hand (true transparent PNG) -->
+        <div class="qintara-hand qintara-hand-right">
+          <img src="hero-hand-right.png" alt="" width="1200" height="896">
         </div>
       </div>
-    </section>
 
-    <!-- 8. ASYMMETRIC EDITORIAL MANIFESTO ([ ! ] CALLOUT + 26% INDENT) -->
-    <section class="dz-manifesto dz-px" data-reveal aria-label="Studio Philosophy">
-      <div class="dz-manifesto-top">
-        <span class="dz-callout-tag">[ ! ]</span>
-        <p class="dz-manifesto-statement">
-          <span class="dz-indent-spacer" aria-hidden="true"></span><strong>Shivam Yadav</strong> turns raw footage into sharp editorial stories, kinetic motion graphics, and retention-driven content systems that refuse to blend into the feed.
+      <!-- Top-Center Editorial Copy + Single Pearlescent Pill CTA -->
+      <div class="hero-center-copy">
+        <h1 class="hero-title hero-enter" id="hero-heading" style="--d:40ms">
+          Visual content <span class="hero-dim">built to make</span><br>
+          attention stop, <span class="hero-dim">and ideas stay</span>
+        </h1>
+
+        <p class="hero-sub hero-enter" style="--d:110ms">
+          Shivam Yadav (Shivamz) · video editor &amp; motion graphics designer<br>
+          where creative instinct and editorial precision move as one
         </p>
-      </div>
-      <div class="dz-manifesto-line"></div>
-      <div class="dz-manifesto-sub">
-        <div class="dz-manifesto-left">Beyond standard cuts.</div>
-        <div class="dz-manifesto-right">
-          <p>Through <strong>Elvove Media</strong>, Shivam Yadav (<strong>Shivamz</strong>) partners with ambitious founders, personal brands, and studios worldwide — pairing frame-accurate pacing with custom 2D/3D motion design.</p>
-          <a class="dz-diff-link" href="/about">
-            <span>Discover our story</span>
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M5 12h14"/><path d="m12 5 7 7-7 7"/>
-            </svg>
-          </a>
+
+        <div class="hero-cta-center hero-enter" style="--d:180ms">
+          <a class="btn-hero-white" href="#selected-work">See it in action <span>→</span></a>
         </div>
       </div>
-    </section>
 
-    <!-- 9. DUAL-ROW EDGE-FADED DISCIPLINE & CLIENT MARQUEE -->
-    <section class="dz-marquee-sec" aria-label="Disciplines and Collaborations">
-      <div class="dz-marquee-fade-l" aria-hidden="true"></div>
-      <div class="dz-marquee-fade-r" aria-hidden="true"></div>
+      <!-- Dead-Center Interactive 3D Crystal Star (True Transparent PNG — Click to Play Showreel) -->
+      <button
+        type="button"
+        class="qintara-crystal-btn hero-enter"
+        id="heroCrystal3d"
+        style="--d:240ms"
+        data-vimeo-id="1251305348"
+        data-video-title="Showreel — Shivam Yadav"
+        data-video-cat="Official Showreel · Elvove Media"
+        aria-label="Play Official Showreel — Shivam Yadav"
+      >
+        <img src="hero-crystal-3d.png" alt="Interactive 3D Crystal Showreel Emblem — Shivam Yadav" fetchpriority="high" width="1024" height="1024">
+        <span class="crystal-play-hint">▶ Play Showreel</span>
+      </button>
 
-      <div class="dz-marquee-row dz-marquee-row--left">
-        <span class="dz-marquee-chip"><i></i>Shivam Yadav</span>
-        <span class="dz-marquee-chip"><i></i>Elvove Media</span>
-        <span class="dz-marquee-chip"><i></i>High-Retention Video Editing</span>
-        <span class="dz-marquee-chip"><i></i>2D &amp; 3D Motion Graphics</span>
-        <span class="dz-marquee-chip"><i></i>Kinetic Typography</span>
-        <span class="dz-marquee-chip"><i></i>Personal Brand Reels</span>
-        <span class="dz-marquee-chip"><i></i>YouTube Storytelling</span>
-        <span class="dz-marquee-chip"><i></i>Shivam Yadav</span>
-        <span class="dz-marquee-chip"><i></i>Elvove Media</span>
-        <span class="dz-marquee-chip"><i></i>High-Retention Video Editing</span>
-        <span class="dz-marquee-chip"><i></i>2D &amp; 3D Motion Graphics</span>
-        <span class="dz-marquee-chip"><i></i>Kinetic Typography</span>
-        <span class="dz-marquee-chip"><i></i>Personal Brand Reels</span>
-        <span class="dz-marquee-chip"><i></i>YouTube Storytelling</span>
-      </div>
-
-      <div class="dz-marquee-row dz-marquee-row--right">
-        <span class="dz-marquee-chip"><i></i>After Effects</span>
-        <span class="dz-marquee-chip"><i></i>Premiere Pro</span>
-        <span class="dz-marquee-chip"><i></i>Blender 3D</span>
-        <span class="dz-marquee-chip"><i></i>DaVinci Resolve</span>
-        <span class="dz-marquee-chip"><i></i>Fizmaa Campaign</span>
-        <span class="dz-marquee-chip"><i></i>Ripple Series</span>
-        <span class="dz-marquee-chip"><i></i>Sound Design &amp; Foley</span>
-        <span class="dz-marquee-chip"><i></i>After Effects</span>
-        <span class="dz-marquee-chip"><i></i>Premiere Pro</span>
-        <span class="dz-marquee-chip"><i></i>Blender 3D</span>
-        <span class="dz-marquee-chip"><i></i>DaVinci Resolve</span>
-        <span class="dz-marquee-chip"><i></i>Fizmaa Campaign</span>
-        <span class="dz-marquee-chip"><i></i>Ripple Series</span>
-        <span class="dz-marquee-chip"><i></i>Sound Design &amp; Foley</span>
-      </div>
-
-      <div class="dz-marquee-ctrl dz-px">
-        <button type="button" class="dz-pause-btn" data-marquee-toggle>Pause Motion</button>
+      <!-- Bottom-Center Subtle Dotted Studio Icons Row -->
+      <div class="qintara-icon-strip hero-enter" style="--d:300ms" aria-label="Production Workflow Highlights">
+        <a href="#what-i-do" class="q-dot-icon" title="Raw Footage In">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="1.6 2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V4"/><path d="M8 8l4-4 4 4"/><path d="M4 15v4h16v-4"/></svg>
+        </a>
+        <a href="#what-i-use" class="q-dot-icon" title="Editorial &amp; Motion">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="1.6 2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="3"/><circle cx="9.5" cy="10" r="1"/><circle cx="14.5" cy="10" r="1"/><path d="M9 15h6"/></svg>
+        </a>
+        <a href="#how-i-do" class="q-dot-icon" title="Rhythm &amp; Pacing">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="1.6 2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15"/><path d="M14 7l5 5-5 5"/></svg>
+        </a>
+        <a href="#selected-work" class="q-dot-icon" title="Selected Work">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="1.6 2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><path d="M9 12h6"/></svg>
+        </a>
+        <a href="contact.html" class="q-dot-icon" title="Ready to Deliver">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="1.6 2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4.5 4.5L19 7.5"/></svg>
+        </a>
       </div>
     </section>
 
-    <!-- 10. FULL-VIEWPORT COLOR-THEMED HORIZONTAL PROJECT SHOWCASE -->
-    <section class="dz-showcase-outer" id="dzShowcaseOuter" aria-label="Featured Projects by Shivam Yadav">
-      <div class="dz-showcase-sticky">
-        <div class="dz-showcase-track" id="dzShowcaseTrack">
-
-          <!-- Panel 01: Deep Navy (#112639) -->
-          <article class="dz-panel">
-            <div class="dz-panel-card" style="--panel-bg:#112639;--panel-fg:#ffffff;" role="button" tabindex="0" data-vimeo-id="1251030965" data-video-title="Medical Industry — Shivam Yadav" data-video-cat="Personal Brand">
-              <div class="dz-panel-media">
-                <iframe src="https://player.vimeo.com/video/1251030965?title=0&amp;byline=0&amp;portrait=0&amp;dnt=1" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen title="Medical Industry — Edited by Shivam Yadav"></iframe>
-              </div>
-              <div class="dz-panel-footer">
-                <div class="dz-panel-tags">
-                  <span>PERSONAL BRAND · EDITORIAL STORYTELLING</span>
-                  <span class="dz-panel-year">2026</span>
-                </div>
-                <div class="dz-panel-title-row">
-                  <h2 class="dz-panel-title">
-                    <span class="dz-roll">
-                      <span class="dz-roll-inner">MEDICAL INDUSTRY</span>
-                      <span class="dz-roll-clone" aria-hidden="true">MEDICAL INDUSTRY</span>
-                    </span>
-                  </h2>
-                  <span class="dz-circle-arrow" aria-hidden="true">
-                    <span class="dz-circle-arrow-inner">
-                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
-                    </span>
-                  </span>
-                </div>
-              </div>
-            </div>
-          </article>
-
-          <!-- Panel 02: Warm Cream & Vermilion (#FDF6E3 / #EE6813) -->
-          <article class="dz-panel">
-            <div class="dz-panel-card" style="--panel-bg:#FDF6E3;--panel-fg:#EE6813;" role="button" tabindex="0" data-vimeo-id="1251030935" data-video-title="Motion Graphics Cut — Shivam Yadav" data-video-cat="Motion Graphics">
-              <div class="dz-panel-media">
-                <iframe src="https://player.vimeo.com/video/1251030935?title=0&amp;byline=0&amp;portrait=0&amp;dnt=1" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen title="Motion Graphics Cut — Shivam Yadav"></iframe>
-              </div>
-              <div class="dz-panel-footer">
-                <div class="dz-panel-tags">
-                  <span>MOTION GRAPHICS · KINETIC DESIGN</span>
-                  <span class="dz-panel-year">2026</span>
-                </div>
-                <div class="dz-panel-title-row">
-                  <h2 class="dz-panel-title">
-                    <span class="dz-roll">
-                      <span class="dz-roll-inner">MOTION CUT</span>
-                      <span class="dz-roll-clone" aria-hidden="true">MOTION CUT</span>
-                    </span>
-                  </h2>
-                  <span class="dz-circle-arrow" aria-hidden="true">
-                    <span class="dz-circle-arrow-inner">
-                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
-                    </span>
-                  </span>
-                </div>
-              </div>
-            </div>
-          </article>
-
-          <!-- Panel 03: Deep Burgundy (#570B20 / #ffffff) -->
-          <article class="dz-panel">
-            <div class="dz-panel-card" style="--panel-bg:#570B20;--panel-fg:#ffffff;" role="button" tabindex="0" data-vimeo-id="1225020650" data-video-title="Fizmaa Campaign 01 — Shivam Yadav" data-video-cat="Fizmaa">
-              <div class="dz-panel-media">
-                <iframe src="https://player.vimeo.com/video/1225020650?title=0&amp;byline=0&amp;portrait=0&amp;dnt=1" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen title="Fizmaa Campaign — Shivam Yadav"></iframe>
-              </div>
-              <div class="dz-panel-footer">
-                <div class="dz-panel-tags">
-                  <span>BRAND CAMPAIGN · VISUAL SYSTEM</span>
-                  <span class="dz-panel-year">2025</span>
-                </div>
-                <div class="dz-panel-title-row">
-                  <h2 class="dz-panel-title">
-                    <span class="dz-roll">
-                      <span class="dz-roll-inner">FIZMAA SERIES</span>
-                      <span class="dz-roll-clone" aria-hidden="true">FIZMAA SERIES</span>
-                    </span>
-                  </h2>
-                  <span class="dz-circle-arrow" aria-hidden="true">
-                    <span class="dz-circle-arrow-inner">
-                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
-                    </span>
-                  </span>
-                </div>
-              </div>
-            </div>
-          </article>
-
-          <!-- Panel 04: Ivory & Coral (#FFFBF2 / #F87C47) -->
-          <article class="dz-panel">
-            <div class="dz-panel-card" style="--panel-bg:#FFFBF2;--panel-fg:#F87C47;" role="button" tabindex="0" data-vimeo-id="1251030866" data-video-title="Design &amp; Motion — Shivam Yadav" data-video-cat="Motion Graphics">
-              <div class="dz-panel-media">
-                <iframe src="https://player.vimeo.com/video/1251030866?title=0&amp;byline=0&amp;portrait=0&amp;dnt=1" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen title="Design and Motion — Shivam Yadav"></iframe>
-              </div>
-              <div class="dz-panel-footer">
-                <div class="dz-panel-tags">
-                  <span>2D / 3D MOTION · VISUAL HOOKS</span>
-                  <span class="dz-panel-year">2026</span>
-                </div>
-                <div class="dz-panel-title-row">
-                  <h2 class="dz-panel-title">
-                    <span class="dz-roll">
-                      <span class="dz-roll-inner">DESIGN &amp; MOTION</span>
-                      <span class="dz-roll-clone" aria-hidden="true">DESIGN &amp; MOTION</span>
-                    </span>
-                  </h2>
-                  <span class="dz-circle-arrow" aria-hidden="true">
-                    <span class="dz-circle-arrow-inner">
-                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
-                    </span>
-                  </span>
-                </div>
-              </div>
-            </div>
-          </article>
-
-          <!-- Panel 05: Obsidian Carbon (#141416 / #ffffff) -->
-          <article class="dz-panel">
-            <div class="dz-panel-card" style="--panel-bg:#141416;--panel-fg:#ffffff;" role="button" tabindex="0" data-vimeo-id="1225020447" data-video-title="Ripple Series 01 — Shivam Yadav" data-video-cat="Ripple">
-              <div class="dz-panel-media">
-                <iframe src="https://player.vimeo.com/video/1225020447?title=0&amp;byline=0&amp;portrait=0&amp;dnt=1" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen title="Ripple Series — Shivam Yadav"></iframe>
-              </div>
-              <div class="dz-panel-footer">
-                <div class="dz-panel-tags">
-                  <span>COMMERCIAL REEL · SOUND &amp; RHYTHM</span>
-                  <span class="dz-panel-year">2025</span>
-                </div>
-                <div class="dz-panel-title-row">
-                  <h2 class="dz-panel-title">
-                    <span class="dz-roll">
-                      <span class="dz-roll-inner">RIPPLE CAMPAIGN</span>
-                      <span class="dz-roll-clone" aria-hidden="true">RIPPLE CAMPAIGN</span>
-                    </span>
-                  </h2>
-                  <span class="dz-circle-arrow" aria-hidden="true">
-                    <span class="dz-circle-arrow-inner">
-                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
-                    </span>
-                  </span>
-                </div>
-              </div>
-            </div>
-          </article>
-
-          <!-- Panel 06: Projects Archive Summary -->
-          <div class="dz-panel dz-panel--summary">
-            <div class="dz-summary-box">
-              <h2>Projects</h2>
-              <p>
-                30 curated edits, motion graphics systems, and creator campaigns crafted for retention.
-                <a class="dz-summary-link" href="/work">
-                  <span>Explore all work</span>
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
-                </a>
-              </p>
-            </div>
-          </div>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- 11. SERVICES WE PROVIDE (GIANT 9XL HEADER + [04] SUMMARY + 4 FROSTED CARDS) -->
-    <section class="dz-section dz-px" data-reveal aria-labelledby="services-sec-title">
-      <div class="dz-sec-header">
+    <!-- ======================================================================
+         01 / WHAT I DO (Original shivamz.me Order — Appears Once, No Repetition)
+         ====================================================================== -->
+    <section class="section-card" id="what-i-do" aria-labelledby="what-heading">
+      <div class="section-head">
         <div>
-          <h2 class="dz-giant-h2" id="services-sec-title">Services We<br>Provide</h2>
-          <a class="dz-learn-bar" href="/services">
-            <span class="dz-learn-bar-line"></span>
-            <span class="dz-learn-bar-row">
-              <span>Explore packages</span>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
-            </span>
-          </a>
+          <div class="mono">01 / WHAT I DO</div>
+          <h2 id="what-heading">I Turn Raw Into Ready.</h2>
         </div>
-
-        <div class="dz-index-summary">
-          <span>[04]</span>
-          <div>
-            <div>Summary</div>
-            <ul>
-              <li>Video Editing</li>
-              <li>Motion Graphics</li>
-              <li>Creative Direction</li>
-              <li>Content Systems</li>
-            </ul>
-          </div>
-        </div>
+        <p>I edit, animate, and design content that gives ideas more clarity, rhythm, and impact.</p>
       </div>
 
-      <div class="dz-cards-4">
-        <article class="dz-service-card">
-          <svg class="dz-service-icon" viewBox="0 0 80 80" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
-            <rect x="10" y="16" width="60" height="48" rx="8"/>
-            <path d="M34 30l18 10-18 10V30Z" fill="currentColor"/>
-          </svg>
+      <div class="grid-3">
+        <a class="clean-card" href="services.html">
+          <span class="mono">01 / Edit</span>
           <div>
             <h3>Video Editing</h3>
-            <p>Frame-accurate pacing, YouTube &amp; podcast storytelling, narrative structure, color grading, and layered sound design.</p>
+            <p>Story, pacing, retention, and sound design for podcasts, interviews, launches, and short-form reels.</p>
           </div>
-        </article>
+        </a>
 
-        <article class="dz-service-card">
-          <svg class="dz-service-icon" viewBox="0 0 80 80" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
-            <circle cx="28" cy="40" r="16"/>
-            <circle cx="52" cy="40" r="16"/>
-            <circle cx="40" cy="26" r="16"/>
-          </svg>
+        <a class="clean-card" href="services.html">
+          <span class="mono">02 / Animate</span>
           <div>
             <h3>Motion Graphics</h3>
-            <p>Custom 2D &amp; 3D animations in After Effects and Blender — kinetic typography, UI explainers, and visual metaphors.</p>
+            <p>Animated titles, dynamic typography, transitions, and branded visual energy built to make key ideas land fast.</p>
           </div>
-        </article>
+        </a>
 
-        <article class="dz-service-card">
-          <svg class="dz-service-icon" viewBox="0 0 80 80" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
-            <path d="M40 10v60M10 40h60M19 19l42 42M61 19L19 61"/>
-            <circle cx="40" cy="40" r="10" fill="var(--bg)"/>
-          </svg>
+        <a class="clean-card" href="services.html">
+          <span class="mono">03 / Design</span>
           <div>
             <h3>Creative Direction</h3>
-            <p>Hook engineering, retention architecture, visual language systems, and pre-production scripting guidance.</p>
+            <p>Frames, visual language, and repeatable content systems so your brand feels cohesive across every platform.</p>
           </div>
-        </article>
-
-        <article class="dz-service-card">
-          <svg class="dz-service-icon" viewBox="0 0 80 80" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
-            <rect x="14" y="14" width="22" height="52" rx="6"/>
-            <rect x="44" y="14" width="22" height="22" rx="6"/>
-            <rect x="44" y="44" width="22" height="22" rx="6"/>
-          </svg>
-          <div>
-            <h3>Social Content</h3>
-            <p>Repeatable monthly short-form Reels, TikToks, and Shorts pipelines engineered for organic reach and authority.</p>
-          </div>
-        </article>
+        </a>
       </div>
     </section>
 
-    <!-- 12. EXPLORE COLLABORATIONS (INTERACTIVE CINEMA LAUNCH ROWS) -->
-    <section class="dz-section dz-px" data-reveal aria-labelledby="collab-sec-title">
-      <div class="dz-sec-header">
+    <!-- ======================================================================
+         02 / WHAT I USE (6 Vibrant Fluid Mesh-Gradient Toolkit Squircles)
+         ====================================================================== -->
+    <section class="section-card" id="what-i-use" aria-labelledby="toolkit-heading">
+      <div class="section-head">
         <div>
-          <h2 class="dz-giant-h2" id="collab-sec-title">Selected<br>Collaborations</h2>
+          <div class="mono">02 / WHAT I USE</div>
+          <h2 id="toolkit-heading">My Tools Move With The Idea.</h2>
         </div>
-        <div class="dz-index-summary">
-          <span>[05]</span>
+        <p>Modern creative software chosen for speed, precision, and flexibility across editorial and motion work.</p>
+      </div>
+
+      <div class="toolkit-grid">
+        <div class="tool-pill tool-ae"><b>Ae</b><span>After Effects</span></div>
+        <div class="tool-pill tool-pr"><b>Pr</b><span>Premiere Pro</span></div>
+        <div class="tool-pill tool-blender"><b>3D</b><span>Blender 3D</span></div>
+        <div class="tool-pill tool-davinci"><b>DR</b><span>DaVinci Resolve</span></div>
+        <div class="tool-pill tool-ai"><b>Ai</b><span>Illustrator</span></div>
+        <div class="tool-pill tool-ps"><b>Ps</b><span>Photoshop</span></div>
+        <div class="tool-pill tool-figma"><b>Fig</b><span>Figma</span></div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         03 / HOW I DO IT (Original 4 Steps)
+         ====================================================================== -->
+    <section class="section-card" id="how-i-do" aria-labelledby="process-heading">
+      <div class="section-head">
+        <div>
+          <div class="mono">03 / HOW I DO IT</div>
+          <h2 id="process-heading">Four Steps. Zero Fluff.</h2>
+        </div>
+        <p>Simple process, tight feedback, deliberate finishing.</p>
+      </div>
+
+      <div class="grid-4">
+        <div class="clean-card">
+          <span class="mono">01</span>
           <div>
-            <div>Archive</div>
-            <ul>
-              <li>80+ Projects Delivered</li>
-              <li>4+ Years Experience</li>
-              <li>Global Creators &amp; Brands</li>
-            </ul>
+            <h3>Brief</h3>
+            <p>Goal, audience, tone, and references.</p>
           </div>
         </div>
-      </div>
-
-      <div class="dz-collab-list">
-        <div class="dz-collab-row" role="button" tabindex="0" data-vimeo-id="1251031021" data-video-title="Storytelling Feature — Shivam Yadav" data-video-cat="Personal Brand">
-          <span class="dz-collab-num">[01]</span>
-          <span class="dz-collab-name">Storytelling Documentary Cut</span>
-          <span class="dz-collab-role">Personal Brand · Narrative Pacing</span>
-          <span class="dz-collab-arrow" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
-          </span>
+        <div class="clean-card">
+          <span class="mono">02</span>
+          <div>
+            <h3>Build</h3>
+            <p>Cut the story and establish direction.</p>
+          </div>
         </div>
-
-        <div class="dz-collab-row" role="button" tabindex="0" data-vimeo-id="1177309661" data-video-title="Visual Rhythm — Shivam Yadav" data-video-cat="Motion Graphics">
-          <span class="dz-collab-num">[02]</span>
-          <span class="dz-collab-name">Visual Rhythm Motion System</span>
-          <span class="dz-collab-role">After Effects · Kinetic Typography</span>
-          <span class="dz-collab-arrow" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
-          </span>
+        <div class="clean-card">
+          <span class="mono">03</span>
+          <div>
+            <h3>Polish</h3>
+            <p>Motion, sound, typography, detail.</p>
+          </div>
         </div>
-
-        <div class="dz-collab-row" role="button" tabindex="0" data-vimeo-id="1225020618" data-video-title="Fizmaa Campaign 02 — Shivam Yadav" data-video-cat="Fizmaa">
-          <span class="dz-collab-num">[03]</span>
-          <span class="dz-collab-name">Fizmaa Brand Production</span>
-          <span class="dz-collab-role">9-Part Commercial Social Campaign</span>
-          <span class="dz-collab-arrow" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
-          </span>
-        </div>
-
-        <div class="dz-collab-row" role="button" tabindex="0" data-vimeo-id="1214323738" data-video-title="Explainer Cut — Shivam Yadav" data-video-cat="Motion Graphics">
-          <span class="dz-collab-num">[04]</span>
-          <span class="dz-collab-name">Product &amp; SaaS Explainer Cut</span>
-          <span class="dz-collab-role">2D / 3D Motion Design · Sound Foley</span>
-          <span class="dz-collab-arrow" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
-          </span>
-        </div>
-
-        <div class="dz-collab-row" role="button" tabindex="0" data-vimeo-id="1225019756" data-video-title="Ripple Series 02 — Shivam Yadav" data-video-cat="Ripple">
-          <span class="dz-collab-num">[05]</span>
-          <span class="dz-collab-name">Ripple Growth Series</span>
-          <span class="dz-collab-role">5-Part Retention Content Suite</span>
-          <span class="dz-collab-arrow" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
-          </span>
+        <div class="clean-card">
+          <span class="mono">04</span>
+          <div>
+            <h3>Deliver</h3>
+            <p>Final formats, ready to publish.</p>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- 13. INVERTED FULL-SCREEN HORIZONTAL SCROLL BANNER -->
-    <section class="dz-standout" id="dzStandout" aria-label="Call to Action Banner">
-      <div class="dz-standout-text" id="dzStandoutText">So, are you ready to Stand out?</div>
+    <!-- ======================================================================
+         04 / SELECTED WORK (Filterable Live Vimeo Grid + Prospeer Stats Bento)
+         ====================================================================== -->
+    <section class="section-card" id="selected-work" aria-labelledby="work-heading">
+      <div class="section-head">
+        <div>
+          <div class="mono">04 / SELECTED WORK</div>
+          <h2 id="work-heading">Selected Work.</h2>
+        </div>
+        <p>A curated view of recent video edits and motion graphics by <strong>Shivam Yadav</strong>. Filter by category or explore the full 30-video library on the Work page.</p>
+      </div>
+
+      <div class="filter-bar">
+        <div class="filter-pills" role="toolbar" aria-label="Filter projects">
+          <button type="button" class="filter-pill active" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" class="filter-pill" data-filter="brand" aria-pressed="false">Personal Brand</button>
+          <button type="button" class="filter-pill" data-filter="motion" aria-pressed="false">Motion Graphics</button>
+          <button type="button" class="filter-pill" data-filter="fizmaa" aria-pressed="false">Fizmaa</button>
+          <button type="button" class="filter-pill" data-filter="ripple" aria-pressed="false">Ripple</button>
+        </div>
+        <a class="mono" href="/work" style="color:#ffffff;">View all 30 projects →</a>
+      </div>
+
+      <div class="video-grid" id="portfolioGrid"></div>
+
+      <!-- Prospeer Conic Light-Beam Stats Bento -->
+      <div class="stats-row">
+        <div class="stat-box">
+          <strong>80+</strong>
+          <span>Projects delivered</span>
+        </div>
+        <div class="stat-box">
+          <strong>4 yrs</strong>
+          <span>Creative production</span>
+        </div>
+        <div class="stat-box">
+          <strong>12k+</strong>
+          <span>Views across edits</span>
+        </div>
+      </div>
     </section>
 
-    <!-- 14. FREQUENTLY ASKED QUESTIONS (MATCHING FAQPage JSON-LD 1:1) -->
-    <section class="dz-section dz-px" id="faq" data-reveal aria-labelledby="faq-heading">
-      <h2 class="dz-faq-heading" id="faq-heading">Frequently Asked Questions</h2>
+    <!-- ======================================================================
+         05 / ABOUT ME & START A PROJECT (3D Separated-Layer Full-Photo Showcase)
+         ====================================================================== -->
+    <section class="section-card" id="start-project" aria-labelledby="cta-heading">
+      <div class="about-depth-stage" id="aboutDepthStage" tabindex="0" aria-label="Hover or tap to reveal About Shivam Yadav">
+        <img class="about-layer-bg" src="shivam-yadav-video-editor.jpg" alt="Shivam Yadav (Shivamz) — Video Editor, Motion Graphics Designer &amp; Founder of Elvove Media" loading="lazy" width="1536" height="864">
+        <div class="about-layer-aura" aria-hidden="true"></div>
+        <div class="about-layer-watermark" aria-hidden="true">SHIVAM<br>YADAV</div>
+        <img class="about-layer-subject" src="shivam-subject.png" alt="" aria-hidden="true" loading="lazy" width="1536" height="864">
+        <div class="about-hover-hint"><span class="hint-dot"></span>Hover to reveal · About Shivam Yadav</div>
 
-      <div class="dz-faq-list">
-        <details class="dz-faq-item" open>
-          <summary>
-            <span>Who is Shivam Yadav (Shivamz)?</span>
-            <svg class="dz-faq-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14"/><path d="M5 12h14"/></svg>
-          </summary>
-          <div class="dz-faq-body">
-            <strong>Shivam Yadav</strong> (known online as <strong>Shivamz</strong> and <a href="https://www.instagram.com/shivamz.ae/" target="_blank" rel="noopener noreferrer">@shivamz.ae</a>) is a video editor, motion graphics designer, and the founder of <strong>Elvove Media</strong>. With 4+ years in creative production and 80+ projects delivered, he turns raw footage into high-retention visual content for creators, founders, and brands.
+        <div class="about-layer-bio">
+          <div class="mono">ABOUT ME · SHIVAM YADAV (SHIVAMZ)</div>
+          <h2 id="cta-heading">Let’s Make Something Move.</h2>
+          <p>I’m <strong>Shivam Yadav</strong> (<strong>Shivamz</strong> / <strong>@shivamz.ae</strong>), video editor, motion graphics designer, and founder of <strong>Elvove Media</strong>. I help businesses, founders, and creators turn raw footage into <strong>content that attracts attention, builds trust, and drives business results</strong>.</p>
+          <p>From <strong>podcasts and short-form reels to custom 2D/3D motion graphics</strong>, every cut is built with stronger hooks, tighter pacing, and clean storytelling.</p>
+          <div style="margin-top:22px;display:flex;gap:12px;flex-wrap:wrap;">
+            <a class="btn-primary" href="/contact">Start Project <span>↗</span></a>
+            <a class="btn-secondary" href="/about">Full Story</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         06 / ENTITY FAQ (100% Visible Match for Google FAQPage Structured Data)
+         ====================================================================== -->
+    <section class="section-card" id="faq" aria-labelledby="faq-heading">
+      <div class="section-head">
+        <div>
+          <div class="mono">06 / FAQ · SHIVAM YADAV</div>
+          <h2 id="faq-heading">Common Questions.</h2>
+        </div>
+        <p>Quick answers about working with <strong>Shivam Yadav</strong> (<strong>Shivamz</strong>) and <strong>Elvove Media</strong>.</p>
+      </div>
+
+      <div class="faq-list">
+        <details class="faq-item" name="shivam-faq" open>
+          <summary>Who is Shivam Yadav (Shivamz)?</summary>
+          <div class="faq-answer">
+            <p><strong>Shivam Yadav</strong> (known online as <strong>Shivamz</strong> and <strong>@shivamz.ae</strong>) is a video editor, motion graphics designer, and the founder of <strong>Elvove Media</strong>. With 4+ years in creative production and 80+ projects delivered, he turns raw footage into high-retention visual content for creators, founders, and brands.</p>
           </div>
         </details>
 
-        <details class="dz-faq-item">
-          <summary>
-            <span>What video editing services does Shivam Yadav offer?</span>
-            <svg class="dz-faq-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14"/><path d="M5 12h14"/></svg>
-          </summary>
-          <div class="dz-faq-body">
-            Shivam Yadav specializes in long-form YouTube and podcast video editing, high-retention short-form Reels and Shorts, narrative brand films, color grading in DaVinci Resolve, and custom sound design. Explore packages on the <a href="/services">Services page</a>.
+        <details class="faq-item" name="shivam-faq">
+          <summary>What video editing services does Shivam Yadav offer?</summary>
+          <div class="faq-answer">
+            <p>Shivam Yadav specializes in long-form YouTube and podcast video editing, high-retention short-form Reels and Shorts, narrative brand films, color grading in DaVinci Resolve, and custom sound design. Explore <a href="/services">packages &amp; services</a>.</p>
           </div>
         </details>
 
-        <details class="dz-faq-item">
-          <summary>
-            <span>What motion graphics and 3D work does Shivam Yadav create?</span>
-            <svg class="dz-faq-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14"/><path d="M5 12h14"/></svg>
-          </summary>
-          <div class="dz-faq-body">
-            Shivam Yadav designs custom 2D and 3D motion graphics using Adobe After Effects and Blender 3D, including kinetic typography, visual hooks, UI/product explainers, and branded motion systems. Browse 30+ live cuts in the <a href="/work">Portfolio</a>.
+        <details class="faq-item" name="shivam-faq">
+          <summary>What motion graphics and 3D work does Shivam Yadav create?</summary>
+          <div class="faq-answer">
+            <p>Shivam Yadav designs custom 2D and 3D motion graphics using Adobe After Effects and Blender 3D, including kinetic typography, visual hooks, UI/product explainers, and branded motion systems. View examples in the <a href="/work">30-project portfolio</a>.</p>
           </div>
         </details>
 
-        <details class="dz-faq-item">
-          <summary>
-            <span>How can I hire Shivam Yadav or start a project with Elvove Media?</span>
-            <svg class="dz-faq-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14"/><path d="M5 12h14"/></svg>
-          </summary>
-          <div class="dz-faq-body">
-            You can book a video editing or motion graphics project directly at <a href="/contact">shivamz.me/contact</a>, email <a href="mailto:shivamz.mov@gmail.com">shivamz.mov@gmail.com</a>, or message <a href="https://www.instagram.com/shivamz.ae/" target="_blank" rel="noopener noreferrer">@shivamz.ae</a> on Instagram.
+        <details class="faq-item" name="shivam-faq">
+          <summary>How can I hire Shivam Yadav or start a project with Elvove Media?</summary>
+          <div class="faq-answer">
+            <p>You can book a video editing or motion graphics project directly at <a href="/contact">shivamz.me/contact</a>, email <a href="mailto:shivamz.mov@gmail.com">shivamz.mov@gmail.com</a>, or message <a href="https://www.instagram.com/shivamz.ae/" target="_blank" rel="noopener noreferrer">@shivamz.ae</a> on Instagram.</p>
           </div>
         </details>
       </div>
     </section>
+
   </main>
 
-  <!-- 15. MONUMENTAL DZ!NR FOOTER -->
-  <footer class="dz-footer dz-px">
-    <div class="dz-footer-top">
-      <div class="dz-footer-cta">
-        <div class="dz-footer-tagline">Cut it once.<br>Cut it right.</div>
-        <a class="dz-wave-btn dz-wave-btn--lg" href="/contact">
-          <svg class="dz-wave-svg" viewBox="0 0 200 120" preserveAspectRatio="none" aria-hidden="true">
-            <path d="M0 32C48 6 96 54 148 24C172 10 188 16 200 28V120H0V32Z"/>
-          </svg>
-          <span>
-            Start a Project
-            <svg class="dz-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
-          </span>
-        </a>
-        <div class="dz-footer-biz">
-          New business — <a class="dz-uline" href="mailto:shivamz.mov@gmail.com">shivamz.mov@gmail.com</a>
-        </div>
-      </div>
-
-      <div class="dz-footer-grid">
-        <ul class="dz-footer-list">
-          <li>
-            <a href="/">
-              <span class="dz-roll"><span class="dz-roll-inner">HOME</span><span class="dz-roll-clone" aria-hidden="true">HOME</span></span>
-            </a>
-          </li>
-          <li>
-            <a href="/work">
-              <span class="dz-roll"><span class="dz-roll-inner">WORK</span><span class="dz-roll-clone" aria-hidden="true">WORK</span></span>
-            </a>
-          </li>
-          <li>
-            <a href="/services">
-              <span class="dz-roll"><span class="dz-roll-inner">SERVICES</span><span class="dz-roll-clone" aria-hidden="true">SERVICES</span></span>
-            </a>
-          </li>
-          <li>
-            <a href="/about">
-              <span class="dz-roll"><span class="dz-roll-inner">ABOUT</span><span class="dz-roll-clone" aria-hidden="true">ABOUT</span></span>
-            </a>
-          </li>
-          <li>
-            <a href="/contact">
-              <span class="dz-roll"><span class="dz-roll-inner">CONTACT</span><span class="dz-roll-clone" aria-hidden="true">CONTACT</span></span>
-            </a>
-          </li>
-        </ul>
-
-        <ul class="dz-footer-list">
-          <li>
-            <a href="https://www.instagram.com/shivamz.ae/" target="_blank" rel="noopener noreferrer" rel="me">
-              <span class="dz-roll"><span class="dz-roll-inner">INSTAGRAM</span><span class="dz-roll-clone" aria-hidden="true">INSTAGRAM</span></span>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
-            </a>
-          </li>
-          <li>
-            <a href="https://www.linkedin.com/in/shivamzae/" target="_blank" rel="noopener noreferrer" rel="me">
-              <span class="dz-roll"><span class="dz-roll-inner">LINKEDIN</span><span class="dz-roll-clone" aria-hidden="true">LINKEDIN</span></span>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
-            </a>
-          </li>
-          <li>
-            <a href="https://vimeo.com/1251305348" target="_blank" rel="noopener noreferrer">
-              <span class="dz-roll"><span class="dz-roll-inner">VIMEO</span><span class="dz-roll-clone" aria-hidden="true">VIMEO</span></span>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
-            </a>
-          </li>
-          <li>
-            <a href="https://github.com/shivamzmov-web" target="_blank" rel="noopener noreferrer" rel="me">
-              <span class="dz-roll"><span class="dz-roll-inner">GITHUB</span><span class="dz-roll-clone" aria-hidden="true">GITHUB</span></span>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
-            </a>
-          </li>
-        </ul>
-
-        <div class="dz-footer-meta">
-          <strong>Elvove Media</strong><br>
-          Founded by Shivam Yadav<br>
-          India · Serving Worldwide
-        </div>
-
-        <div class="dz-footer-meta">
-          © 2026 Shivam Yadav (Shivamz)<br>
-          All rights reserved.
-        </div>
-      </div>
-    </div>
-
-    <div class="dz-footer-wordmark" aria-hidden="true">
-      <svg class="dz-wordmark-svg" viewBox="0 0 1465 305" fill="currentColor">
-        <path d="M120 0C179 0 222 31 227 89H165C161 62 144 48 117 48C89 48 70 61 70 82C70 101 85 111 118 119L153 127C206 139 234 166 234 214C234 271 189 305 119 305C51 305 6 271 2 209H65C69 240 89 257 122 257C153 257 172 242 172 220C172 199 157 188 122 180L86 171C35 159 8 133 8 87C8 33 52 0 120 0Z"/>
-        <path d="M270 303V2H333V123H435V2H498V303H435V179H333V303H270Z"/>
-        <g class="wm-bang">
-          <path d="M538 249H608V303H538V249Z"/>
-          <path d="M555 224L542 95V2H604V95L591 224H555Z"/>
-        </g>
-        <path d="M638 2H705L768 228L831 2H898L804 303H732L638 2Z"/>
-        <path fill-rule="evenodd" clip-rule="evenodd" d="M982 2H1054L1148 303H1081L1062 240H974L955 303H888L982 2ZM1018 74L989 186H1047L1018 74Z"/>
-        <path d="M1172 303V2H1250L1316 196L1382 2H1460V303H1399V108L1339 282H1293L1233 108V303H1172Z"/>
-      </svg>
+  <!-- FOOTER -->
+  <footer class="site-footer wrap">
+    <div class="mono">© 2026 Shivam Yadav (Shivamz) · Video Editor, Motion Graphics &amp; Elvove Media</div>
+    <div class="footer-links">
+      <a href="/work">Work</a>
+      <a href="/services">Services</a>
+      <a href="/about">About</a>
+      <a href="/contact">Contact</a>
+      <a href="https://www.instagram.com/shivamz.ae/" target="_blank" rel="noopener noreferrer" rel="me">Instagram</a>
+      <a href="https://www.linkedin.com/in/shivamzae/" target="_blank" rel="noopener noreferrer" rel="me">LinkedIn</a>
+      <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=shivamz.mov@gmail.com&amp;su=Project%20Inquiry" target="_blank" rel="noopener noreferrer">Email</a>
     </div>
   </footer>
 
-  <!-- 16. NATIVE <DIALOG> CINEMA LIGHTBOX MODAL -->
+  <!-- NATIVE <DIALOG> CINEMA LIGHTBOX MODAL (Signature 3D Gradient Type Box) -->
   <dialog id="videoModal" closedby="any" aria-labelledby="videoModalTitle">
     <div class="modal-header-bar">
       <div class="modal-title-group">
-        <span class="modal-cat-badge" id="videoModalCat">OFFICIAL SHOWREEL</span>
-        <h2 id="videoModalTitle">Official Showreel — Shivam Yadav</h2>
+        <span class="modal-cat-badge" id="videoModalCat">ELVOVE MEDIA</span>
+        <h2 id="videoModalTitle">Project Showcase — Shivam Yadav</h2>
       </div>
       <form method="dialog">
-        <button type="submit" class="modal-close-btn" aria-label="Close Video Player">✕</button>
+        <button type="submit" class="modal-close-btn" aria-label="Close video player" autofocus>✕</button>
       </form>
     </div>
     <div class="modal-video-container">
@@ -988,14 +591,15 @@
     </div>
     <div class="modal-footer-bar">
       <div class="modal-footer-hints">
-        <span>Shivam Yadav · Elvove Media Cinema</span>
-        <span>Press <kbd>ESC</kbd> or click backdrop to close</span>
+        <span>Press <kbd>ESC</kbd> or click outside to close</span>
+        <span>·</span>
+        <span>Directed &amp; Edited by <strong>Shivam Yadav</strong></span>
       </div>
-      <a class="modal-footer-cta" href="/contact">Book Similar Edit ↗</a>
+      <a class="modal-footer-cta" href="/contact">Hire Shivam <span>↗</span></a>
     </div>
   </dialog>
 
   <script src="videos.js"></script>
-  <script src="app.js" defer></script>
+  <script src="app.js"></script>
 </body>
 </html>
