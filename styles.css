@@ -93,8 +93,13 @@ html {
 
 body {
   background-color: var(--bg);
-  background-image: radial-gradient(var(--dot-color) 1px, transparent 1px);
-  background-size: 20px 20px;
+  background-image:
+    radial-gradient(var(--dot-color) 1px, transparent 1px),
+    radial-gradient(ellipse 100% 34% at 50% 0%, rgba(var(--aura-1-rgb), 0.15) 0%, rgba(var(--aura-2-rgb), 0.06) 40%, transparent 74%),
+    radial-gradient(ellipse 80% 28% at 92% 34%, rgba(var(--aura-3-rgb), 0.1) 0%, transparent 68%),
+    radial-gradient(ellipse 80% 28% at 8% 66%, rgba(var(--aura-2-rgb), 0.09) 0%, transparent 68%),
+    radial-gradient(ellipse 100% 34% at 50% 100%, rgba(var(--aura-1-rgb), 0.16) 0%, rgba(var(--aura-2-rgb), 0.07) 42%, transparent 76%);
+  background-size: 20px 20px, 100% 100%, 100% 100%, 100% 100%, 100% 100%;
   color: var(--fg);
   font-family: var(--font-sans);
   line-height: 1.48;
@@ -102,6 +107,15 @@ body {
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   transition: background-color 0.35s var(--ease-std), color 0.35s var(--ease-std);
+}
+
+html[data-mood="light"] body {
+  background-image:
+    radial-gradient(var(--dot-color) 1px, transparent 1px),
+    radial-gradient(ellipse 100% 34% at 50% 0%, rgba(var(--aura-1-rgb), 0.08) 0%, transparent 70%),
+    radial-gradient(ellipse 80% 28% at 92% 38%, rgba(var(--aura-2-rgb), 0.07) 0%, transparent 68%),
+    radial-gradient(ellipse 80% 28% at 8% 70%, rgba(var(--aura-3-rgb), 0.06) 0%, transparent 68%),
+    radial-gradient(ellipse 100% 34% at 50% 100%, rgba(var(--aura-1-rgb), 0.09) 0%, transparent 72%);
 }
 
 a {
