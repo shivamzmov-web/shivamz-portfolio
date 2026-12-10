@@ -170,7 +170,6 @@
         '<div class="sv-showcase-hud" aria-hidden="true">' +
           '<span id="svShowcaseIdx">01 / 0' + showcaseTrack.children.length + '</span>' +
           '<div class="sv-showcase-bar"><div class="sv-showcase-bar-fill" id="svShowcaseBarFill"></div></div>' +
-          '<span>SCROLL TO EXPLORE</span>' +
         '</div>'
       );
       showcaseBarFill = document.getElementById('svShowcaseBarFill');
@@ -732,7 +731,7 @@
                   '<iframe src="https://www.instagram.com/reel/' + escapeAttr(v.code) + '/embed/" loading="lazy" allowtransparency="true" allowfullscreen="true" scrolling="no" title="' + escapeAttr(v.title) + ' — ' + escapeAttr(profile.name) + '"></iframe>' +
                 '</div>' +
                 '<div class="sv-profile-vid-meta">' +
-                  '<span style="font-size:12.5px;color:rgba(255,255,255,0.68);">Instagram Reel</span>' +
+                  '<span></span>' +
                   '<a class="modal-footer-cta" href="' + escapeAttr(v.url) + '" target="_blank" rel="noopener noreferrer">Open Reel ↗</a>' +
                 '</div>' +
               '</div>'
@@ -757,7 +756,6 @@
         .join('');
 
       bodyEl.innerHTML =
-        '<div class="sv-client-tags">' + tagsHtml + '</div>' +
         '<div class="sv-profile-videos' + (isReelsOnly ? ' sv-profile-videos--reels' : '') + '">' + vidsHtml + '</div>';
     }
 
@@ -786,9 +784,6 @@
         const avatarHtml = p.avatar
           ? '<img src="' + escapeAttr(p.avatar) + '" alt="' + escapeAttr(p.name) + '" loading="lazy">'
           : escapeAttr(p.initials || p.name.slice(0, 2).toUpperCase());
-        const tagsHtml = (p.services || []).slice(0, 3)
-          .map(function (s) { return '<span>' + escapeAttr(s) + '</span>'; })
-          .join('');
 
         return (
           '<article class="sv-client-card ' + accentClass + '" role="button" tabindex="0" data-client-id="' + escapeAttr(p.id) + '" aria-label="View work done for ' + escapeAttr(p.name) + '">' +
@@ -805,12 +800,9 @@
                 '<span class="sv-client-count">' + countLabel + '</span>' +
               '</div>' +
             '</div>' +
-            '<div>' +
-              '<div class="sv-client-tags" style="margin-bottom:16px;">' + tagsHtml + '</div>' +
-              '<div class="sv-client-foot">' +
-                '<span>' + (isReels ? 'Watch Creator Reels' : 'View Client Work') + '</span>' +
-                '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>' +
-              '</div>' +
+            '<div class="sv-client-foot">' +
+              '<span>' + (isReels ? 'Watch Reels' : 'View Work') + '</span>' +
+              '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>' +
             '</div>' +
           '</article>'
         );
