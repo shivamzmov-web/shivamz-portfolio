@@ -301,15 +301,19 @@
         }
       }
 
-      // 4. Lerped Horizontal Statement Glide
+      // 4. Lerped Horizontal Statement Glide (Desktop / Tablet Only)
       if (standoutSec && standoutText) {
-        const rect = standoutSec.getBoundingClientRect();
-        const total = vh + rect.height;
-        const clamped = Math.max(0, Math.min(1, (vh - rect.top) / total));
-        lerpedStandout += (clamped - lerpedStandout) * 0.1;
-        const maxGlide = Math.max(240, standoutText.scrollWidth - vw * 0.65);
-        const x = (0.24 - lerpedStandout * 0.9) * maxGlide;
-        standoutText.style.transform = 'translate3d(' + x.toFixed(1) + 'px, 0, 0)';
+        if (vw >= 768) {
+          const rect = standoutSec.getBoundingClientRect();
+          const total = vh + rect.height;
+          const clamped = Math.max(0, Math.min(1, (vh - rect.top) / total));
+          lerpedStandout += (clamped - lerpedStandout) * 0.1;
+          const maxGlide = Math.max(240, standoutText.scrollWidth - vw * 0.65);
+          const x = (0.24 - lerpedStandout * 0.9) * maxGlide;
+          standoutText.style.transform = 'translate3d(' + x.toFixed(1) + 'px, 0, 0)';
+        } else {
+          standoutText.style.transform = '';
+        }
       }
 
       // 5. /about Word-by-Word Scroll Quote

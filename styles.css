@@ -3959,6 +3959,23 @@ a, button, .sv-client-card, .sv-panel-card, .sv-work-item, .sv-reel-frame {
     font-size: 14px;
   }
 
+  /* Standout Banner: centered, readable wrapped typography on mobile */
+  .sv-standout {
+    margin-top: 64px;
+    min-height: 42svh;
+    justify-content: center;
+    padding: 56px 20px;
+  }
+
+  .sv-standout-text {
+    white-space: normal;
+    text-align: center;
+    font-size: clamp(36px, 11vw, 52px);
+    line-height: 1.05;
+    padding-inline: 0;
+    transform: none !important;
+  }
+
   /* Subpage Header & Horizontal Swipeable /work Filters */
   .sv-page-hero {
     padding-top: calc(76px + env(safe-area-inset-top));
