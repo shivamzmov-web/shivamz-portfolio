@@ -779,30 +779,29 @@
           : vids.length + ' Edits';
         const viewsPill = p.totalViews
           ? '<span class="sv-client-views">' + escapeAttr(p.totalViews) + ' Views</span>'
-          : '';
+          : '<span class="sv-client-views">' + countLabel + '</span>';
         const accentClass = 'sv-client-card--' + (p.accent || 'violet');
-        const avatarHtml = p.avatar
-          ? '<img src="' + escapeAttr(p.avatar) + '" alt="' + escapeAttr(p.name) + '" loading="lazy">'
-          : escapeAttr(p.initials || p.name.slice(0, 2).toUpperCase());
+        const photoHtml = p.avatar
+          ? '<img class="sv-client-photo" src="' + escapeAttr(p.avatar) + '" alt="' + escapeAttr(p.name) + '" loading="lazy">'
+          : '<div class="sv-client-photo-fallback">' + escapeAttr(p.initials || p.name.slice(0, 2).toUpperCase()) + '</div>';
 
         return (
           '<article class="sv-client-card ' + accentClass + '" role="button" tabindex="0" data-client-id="' + escapeAttr(p.id) + '" aria-label="View work done for ' + escapeAttr(p.name) + '">' +
-            '<div class="sv-client-head">' +
-              '<div class="sv-client-id">' +
-                '<div class="sv-client-avatar">' + avatarHtml + '</div>' +
-                '<div>' +
-                  '<h3 class="sv-client-name">' + escapeAttr(p.name) + '</h3>' +
-                  '<div class="sv-client-role">' + escapeAttr(p.role) + '</div>' +
-                '</div>' +
-              '</div>' +
-              '<div class="sv-client-badges">' +
-                viewsPill +
-                '<span class="sv-client-count">' + countLabel + '</span>' +
-              '</div>' +
+            photoHtml +
+            '<div class="sv-client-scrim" aria-hidden="true"></div>' +
+            '<div class="sv-client-top">' +
+              viewsPill +
+              '<span class="sv-client-arrow" aria-hidden="true">' +
+                '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>' +
+              '</span>' +
             '</div>' +
-            '<div class="sv-client-foot">' +
-              '<span>' + (isReels ? 'Watch Reels' : 'View Work') + '</span>' +
-              '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>' +
+            '<div class="sv-client-bottom">' +
+              '<h3 class="sv-client-name">' + escapeAttr(p.name) + '</h3>' +
+              '<div class="sv-client-meta">' +
+                '<span>' + escapeAttr(countLabel) + '</span>' +
+                '<span class="sv-client-dot" aria-hidden="true">·</span>' +
+                '<span>' + escapeAttr(p.role.split('·')[0].trim()) + '</span>' +
+              '</div>' +
             '</div>' +
           '</article>'
         );
