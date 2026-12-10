@@ -92,9 +92,7 @@ html {
 }
 
 body {
-  position: relative;
-  z-index: 0;
-  background-color: transparent;
+  background-color: var(--bg);
   background-image: radial-gradient(var(--dot-color) 1px, transparent 1px);
   background-size: 20px 20px;
   color: var(--fg);
@@ -104,22 +102,6 @@ body {
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   transition: background-color 0.35s var(--ease-std), color 0.35s var(--ease-std);
-}
-
-/* Fixed Full-Viewport Bottom Horizon Aura Dome */
-body::before {
-  content: "";
-  position: fixed;
-  inset: 0;
-  z-index: -1;
-  pointer-events: none;
-  background-image:
-    radial-gradient(ellipse 85% 58% at 50% 106%, rgba(255, 255, 255, 0.58) 0%, rgba(var(--aura-2-rgb), 0.52) 22%, rgba(var(--aura-1-rgb), 0.44) 50%, transparent 78%);
-  transition: opacity 0.35s var(--ease-std);
-}
-
-html[data-mood="light"] body::before {
-  opacity: 0.28;
 }
 
 a {
@@ -261,12 +243,12 @@ ol {
   position: relative;
   z-index: 50;
   width: 100%;
-  padding: 24px 36px 16px;
+  padding: 20px 36px;
   font-size: 14px;
-  line-height: 1.45;
-  align-items: flex-start;
+  line-height: 1.4;
+  align-items: center;
   justify-content: space-between;
-  gap: 40px;
+  gap: 32px;
 }
 
 @media (min-width: 1024px) {
@@ -277,16 +259,14 @@ ol {
 
 .sv-header-left {
   display: flex;
-  align-items: flex-start;
-  gap: clamp(56px, 9vw, 150px);
-  flex: 1;
+  align-items: center;
+  gap: 32px;
 }
 
 .sv-header-right {
   display: flex;
-  align-items: flex-start;
-  justify-content: space-between;
-  flex: 1;
+  align-items: center;
+  justify-content: flex-end;
   gap: 32px;
 }
 
@@ -312,8 +292,9 @@ ol {
 
 .sv-nav-col {
   display: flex;
-  flex-direction: column;
-  gap: 3px;
+  flex-direction: row;
+  align-items: center;
+  gap: 24px;
 }
 
 .sv-nav-muted {
@@ -727,23 +708,19 @@ button:hover .sv-roll-clone,
   }
 }
 
-/* Iridescent Violet-Lavender Stage Horizon Glow (Dark Mode) */
+/* Crisp Curved Horizon Aura Dome (Anchored Still in Hero) */
 .sv-hero-aura {
   position: absolute;
-  inset: -12% -10% -18% -10%;
+  inset: 0;
   z-index: 0;
   pointer-events: none;
   background:
-    radial-gradient(ellipse 68% 44% at 50% 94%, rgba(255, 255, 255, 0.22) 0%, rgba(var(--aura-2-rgb), 0.34) 24%, rgba(var(--aura-1-rgb), 0.28) 50%, transparent 76%),
-    radial-gradient(ellipse 40% 35% at 86% 22%, rgba(var(--aura-3-rgb), 0.22) 0%, transparent 70%);
-  filter: blur(30px);
+    radial-gradient(ellipse 85% 65% at 50% 108%, rgba(255, 255, 255, 0.52) 0%, rgba(var(--aura-2-rgb), 0.48) 24%, rgba(var(--aura-1-rgb), 0.42) 52%, transparent 78%);
 }
 
 html[data-mood="light"] .sv-hero-aura {
   background:
-    radial-gradient(ellipse 52% 46% at 86% 18%, rgba(var(--aura-1-rgb), 0.14) 0%, rgba(var(--aura-2-rgb), 0.09) 42%, transparent 74%),
-    radial-gradient(ellipse 48% 36% at 14% 88%, rgba(var(--aura-3-rgb), 0.1) 0%, transparent 70%);
-  filter: blur(42px);
+    radial-gradient(ellipse 75% 58% at 50% 108%, rgba(var(--aura-1-rgb), 0.16) 0%, rgba(var(--aura-2-rgb), 0.1) 42%, transparent 74%);
   opacity: 1;
 }
 
@@ -1317,7 +1294,7 @@ html[data-mood="light"] .sv-hero-accent-dot {
   --card-c1: 124, 58, 255;
   --card-c2: 232, 121, 249;
   position: relative;
-  min-height: 330px;
+  min-height: 230px;
   border-radius: var(--radius-card);
   border: 1px solid rgba(255, 255, 255, 0.13);
   background-color: #08080e;
@@ -2805,6 +2782,9 @@ html[data-mood="light"] .sv-hero-accent-dot {
 }
 
 .sv-footer-meta {
+  grid-column: 1 / -1;
+  padding-top: 16px;
+  border-top: 1px solid var(--border);
   font-size: 13.5px;
   color: var(--muted-fg);
   line-height: 1.55;
