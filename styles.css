@@ -3950,3 +3950,178 @@ a, button, .sv-client-card, .sv-panel-card, .sv-work-item, .sv-reel-frame {
   }
 }
 
+/* ==========================================================================
+   19. ENHANCED CHROMATIC AURA GRADIENTS (MULTI-ZONE LUMINOUS BLOOM)
+   ========================================================================== */
+body {
+  background-image:
+    radial-gradient(var(--dot-color) 1px, transparent 1px),
+    radial-gradient(ellipse 90% 52% at 50% 0%, rgba(var(--aura-1-rgb), 0.16) 0%, rgba(var(--aura-2-rgb), 0.08) 38%, transparent 72%),
+    radial-gradient(ellipse 75% 42% at 88% 36%, rgba(var(--aura-3-rgb), 0.12) 0%, transparent 68%),
+    radial-gradient(ellipse 75% 42% at 12% 68%, rgba(var(--aura-2-rgb), 0.12) 0%, transparent 68%),
+    radial-gradient(ellipse 95% 46% at 50% 100%, rgba(var(--aura-1-rgb), 0.2) 0%, rgba(var(--aura-2-rgb), 0.1) 42%, transparent 76%);
+  background-size: 22px 22px, 100% 100%, 100% 100%, 100% 100%, 100% 100%;
+  background-attachment: scroll;
+}
+
+/* Richer Hero Horizon Bloom + Luminous Gradient SHIVAMZ Letters */
+.sv-hero-aura {
+  background:
+    radial-gradient(ellipse 78% 58% at 50% 96%, rgba(255, 255, 255, 0.34) 0%, rgba(var(--aura-2-rgb), 0.52) 24%, rgba(var(--aura-1-rgb), 0.44) 50%, transparent 78%),
+    radial-gradient(ellipse 52% 44% at 86% 18%, rgba(var(--aura-3-rgb), 0.36) 0%, rgba(var(--aura-1-rgb), 0.16) 46%, transparent 74%),
+    radial-gradient(ellipse 46% 38% at 14% 24%, rgba(var(--aura-2-rgb), 0.24) 0%, transparent 70%);
+  filter: blur(28px);
+}
+
+html[data-mood="light"] .sv-hero-aura {
+  background:
+    radial-gradient(ellipse 68% 54% at 84% 16%, rgba(var(--aura-1-rgb), 0.22) 0%, rgba(var(--aura-2-rgb), 0.16) 40%, transparent 74%),
+    radial-gradient(ellipse 62% 48% at 16% 88%, rgba(var(--aura-3-rgb), 0.18) 0%, rgba(var(--aura-2-rgb), 0.1) 44%, transparent 74%);
+  filter: blur(36px);
+}
+
+.sv-hero-display--full .sv-char {
+  background: linear-gradient(180deg, #ffffff 28%, rgba(var(--aura-2-rgb), 0.94) 82%, rgba(var(--aura-1-rgb), 0.9) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+html[data-mood="light"] .sv-hero-display--full .sv-char {
+  background: linear-gradient(180deg, #0b0b12 24%, var(--aura-1) 96%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Luminous Manifesto Accent & Glowing Divider */
+.sv-manifesto-statement strong {
+  background: linear-gradient(120deg, #ffffff 10%, var(--aura-2) 55%, var(--aura-1) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+html[data-mood="light"] .sv-manifesto-statement strong {
+  background: linear-gradient(120deg, var(--aura-1) 0%, var(--aura-2) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.sv-manifesto-line {
+  height: 2px;
+  background: linear-gradient(90deg, var(--aura-1) 0%, var(--aura-2) 52%, var(--aura-3) 100%);
+  box-shadow: 0 0 22px rgba(var(--aura-1-rgb), 0.65);
+}
+
+/* Deeper Saturated Aura Bento & Capability Cards */
+.sv-aura-card {
+  background-image:
+    radial-gradient(rgba(255, 255, 255, 0.09) 1px, transparent 1px),
+    radial-gradient(ellipse 105% 74% at 50% 106%, rgba(255, 255, 255, 0.92) 0%, rgba(var(--card-c2), 0.88) 24%, rgba(var(--card-c1), 0.68) 54%, transparent 84%),
+    radial-gradient(ellipse 68% 46% at 88% 0%, rgba(var(--card-c1), 0.24) 0%, transparent 72%);
+  background-size: 14px 14px, 100% 100%, 100% 100%;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.18), 0 18px 48px -22px rgba(var(--card-c1), 0.42);
+}
+
+.sv-aura-card--perimeter {
+  background-image:
+    radial-gradient(rgba(255, 255, 255, 0.08) 1px, transparent 1px),
+    radial-gradient(ellipse 68% 54% at 50% 56%, #07070c 26%, rgba(var(--card-c1), 0.56) 76%, rgba(var(--card-c2), 0.86) 100%);
+  background-size: 14px 14px, 100% 100%;
+}
+
+.sv-aura-num {
+  background: linear-gradient(180deg, #ffffff 30%, rgba(var(--card-c2), 0.95) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Showcase Panels & Full Archive Ambient Glow */
+.sv-panel-card {
+  background-image:
+    radial-gradient(rgba(255, 255, 255, 0.08) 1px, transparent 1px),
+    radial-gradient(ellipse 102% 54% at 50% 106%, rgba(255, 255, 255, 0.62) 0%, rgba(var(--p-c2), 0.68) 28%, rgba(var(--p-c1), 0.62) 58%, transparent 86%),
+    radial-gradient(ellipse 60% 34% at 85% 0%, rgba(var(--p-c1), 0.22) 0%, transparent 72%);
+  background-size: 16px 16px, 100% 100%, 100% 100%;
+  box-shadow: 0 28px 80px -24px rgba(var(--p-c1), 0.44), inset 0 1px 0 rgba(255, 255, 255, 0.16);
+}
+
+.sv-summary-box {
+  position: relative;
+}
+
+.sv-summary-box::before {
+  content: "";
+  position: absolute;
+  inset: -40% -20%;
+  z-index: -1;
+  pointer-events: none;
+  background: radial-gradient(ellipse 65% 55% at 50% 50%, rgba(var(--aura-1-rgb), 0.26) 0%, rgba(var(--aura-2-rgb), 0.14) 45%, transparent 75%);
+  filter: blur(42px);
+}
+
+/* Richer Chromatic Client / Creator Cards */
+.sv-client-card {
+  background-image:
+    radial-gradient(rgba(255, 255, 255, 0.085) 1px, transparent 1px),
+    radial-gradient(ellipse 104% 72% at 50% 108%, rgba(255, 255, 255, 0.78) 0%, rgba(var(--card-c2), 0.74) 26%, rgba(var(--card-c1), 0.62) 56%, transparent 86%),
+    radial-gradient(ellipse 65% 45% at 92% 6%, rgba(var(--card-c1), 0.26) 0%, transparent 70%);
+  background-size: 14px 14px, 100% 100%, 100% 100%;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.18), 0 20px 56px -22px rgba(var(--card-c1), 0.44);
+}
+
+/* Radiant Giant Section Headings & Standout Gradient Text */
+.sv-giant-h2 .sv-mask-inner {
+  background: linear-gradient(180deg, var(--fg) 38%, rgba(var(--aura-2-rgb), 0.88) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.sv-standout {
+  position: relative;
+}
+
+.sv-standout::before {
+  content: "";
+  position: absolute;
+  inset: -24% 0;
+  pointer-events: none;
+  background: radial-gradient(ellipse 68% 60% at 50% 50%, rgba(var(--aura-1-rgb), 0.28) 0%, rgba(var(--aura-2-rgb), 0.18) 42%, transparent 76%);
+  filter: blur(44px);
+}
+
+.sv-standout-text {
+  background: linear-gradient(90deg, #ffffff 0%, var(--aura-2) 38%, var(--aura-1) 70%, var(--aura-3) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+html[data-mood="light"] .sv-standout-text {
+  background: linear-gradient(90deg, #0b0b12 0%, var(--aura-1) 52%, var(--aura-2) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Vibrant Luminous Footer Horizon & Wordmark */
+.sv-footer::before {
+  height: 76%;
+  background:
+    radial-gradient(ellipse 72% 64% at 50% 96%, rgba(255, 255, 255, 0.32) 0%, rgba(var(--aura-2-rgb), 0.5) 26%, rgba(var(--aura-1-rgb), 0.42) 54%, transparent 80%),
+    radial-gradient(ellipse 46% 40% at 20% 80%, rgba(var(--aura-3-rgb), 0.26) 0%, transparent 72%);
+  filter: blur(34px);
+}
+
+.sv-footer-wordmark {
+  background: linear-gradient(180deg, var(--fg) 10%, var(--aura-2) 58%, var(--aura-1) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+
