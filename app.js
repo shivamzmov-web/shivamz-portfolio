@@ -580,26 +580,102 @@
   });
 
   // --------------------------------------------------------------------------
-  // 11. Floating Magnetic "PLAY REEL" Cursor on Showreel Stage (Desktop Only)
+  // 11. Site-Wide Custom Magnetic Luminous Cursor (Desktop Fine-Pointer Only)
   // --------------------------------------------------------------------------
-  const reelFrame = document.querySelector('.sv-reel-frame');
-  if (reelFrame && !prefersReducedMotion && !isTouchDevice) {
-    const cursorEl = document.createElement('div');
-    cursorEl.className = 'sv-reel-cursor';
-    cursorEl.textContent = '▶ Play Showreel';
-    reelFrame.appendChild(cursorEl);
+  const hasFinePointer = window.matchMedia && window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+  if (hasFinePointer && !isTouchDevice) {
+    document.documentElement.classList.add('has-custom-cursor');
 
-    reelFrame.addEventListener('pointerenter', function () {
-      reelFrame.classList.add('has-cursor');
-    });
-    reelFrame.addEventListener('pointerleave', function () {
-      reelFrame.classList.remove('has-cursor');
-    });
-    reelFrame.addEventListener('pointermove', function (e) {
-      const r = reelFrame.getBoundingClientRect();
-      reelFrame.style.setProperty('--cx', (e.clientX - r.left).toFixed(1) + 'px');
-      reelFrame.style.setProperty('--cy', (e.clientY - r.top).toFixed(1) + 'px');
+    const dotEl = document.createElement('div');
+    dotEl.className = 'sv-cursor-dot';
+    dotEl.setAttribute('aria-hidden', 'true');
+
+    const ringEl = document.createElement('div');
+    ringEl.className = 'sv-cursor-ring';
+    ringEl.setAttribute('aria-hidden', 'true');
+
+    document.body.appendChild(dotEl);
+    document.body.appendChild(ringEl);
+
+    let mx = -100, my = -100;
+    let rx = -100, ry = -100;
+    let cursorVisible = false;
+
+    function setCursorVisibility(show) {
+      if (cursorVisible === show) return;
+      cursorVisible = show;
+      dotEl.classList.toggle('is-visible', show);
+      ringEl.classList.toggle('is-visible', show);
+    }
+
+    function updateCursorState(target) {
+      if (!target || !target.closest) return;
+      if (target.tagName === 'IFRAME' || target.closest('input, textarea, select')) {
+        setCursorVisibility(false);
+        return;
+      }
+      setCursorVisibility(true);
+
+      const clientCard = target.closest('.sv-client-card');
+      const videoCard = target.closest('.sv-reel-frame, .sv-panel-card, .sv-work-item');
+      const interactive = target.closest('a, button, summary, [role="button"]');
+
+      if (clientCard) {
+        ringEl.textContent = 'View Reels';
+        ringEl.classList.add('is-label');
+        ringEl.classList.remove('is-hover');
+        dotEl.classList.add('is-label');
+        dotEl.classList.remove('is-hover');
+      } else if (videoCard) {
+        ringEl.textContent = '▶ Play';
+        ringEl.classList.add('is-label');
+        ringEl.classList.remove('is-hover');
+        dotEl.classList.add('is-label');
+        dotEl.classList.remove('is-hover');
+      } else if (interactive) {
+        ringEl.textContent = '';
+        ringEl.classList.remove('is-label');
+        ringEl.classList.add('is-hover');
+        dotEl.classList.remove('is-label');
+        dotEl.classList.add('is-hover');
+      } else {
+        ringEl.textContent = '';
+        ringEl.classList.remove('is-label', 'is-hover');
+        dotEl.classList.remove('is-label', 'is-hover');
+      }
+    }
+
+    window.addEventListener('pointermove', function (e) {
+      if (e.pointerType && e.pointerType !== 'mouse') return;
+      mx = e.clientX;
+      my = e.clientY;
+      if (!cursorVisible) {
+        rx = mx;
+        ry = my;
+      }
+      dotEl.style.transform = 'translate3d(' + mx + 'px, ' + my + 'px, 0)';
+      updateCursorState(e.target);
     }, { passive: true });
+
+    window.addEventListener('pointerdown', function () {
+      ringEl.classList.add('is-down');
+    }, { passive: true });
+
+    window.addEventListener('pointerup', function () {
+      ringEl.classList.remove('is-down');
+    }, { passive: true });
+
+    document.addEventListener('mouseleave', function () {
+      setCursorVisibility(false);
+    });
+
+    function tickCursor() {
+      rx += (mx - rx) * 0.16;
+      ry += (my - ry) * 0.16;
+      ringEl.style.transform = 'translate3d(' + rx.toFixed(1) + 'px, ' + ry.toFixed(1) + 'px, 0)';
+      requestAnimationFrame(tickCursor);
+    }
+    requestAnimationFrame(tickCursor);
   }
 
   // --------------------------------------------------------------------------
