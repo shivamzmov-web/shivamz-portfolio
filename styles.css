@@ -3768,6 +3768,16 @@ a, button, .sv-client-card, .sv-panel-card, .sv-work-item, .sv-reel-frame {
 }
 
 @media (max-width: 767px) {
+  /* Instant First Paint on Mobile (no blocking preloader curtain) */
+  .sv-loader {
+    display: none !important;
+  }
+
+  .sv-hero-display .sv-char {
+    opacity: 1;
+    transform: none;
+  }
+
   /* Hero: crisp above-the-fold balance */
   .sv-hero {
     padding-top: calc(78px + env(safe-area-inset-top));

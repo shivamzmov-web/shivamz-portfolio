@@ -14,7 +14,8 @@
   const loaderBeam = document.getElementById('svLoaderBeam');
   const loaderCounter = document.getElementById('svLoaderCounter');
 
-  let shouldPlayLoader = Boolean(loader);
+  const isMobileViewport = window.innerWidth < 768;
+  let shouldPlayLoader = Boolean(loader) && !isMobileViewport;
   try {
     if (sessionStorage.getItem('shivam_luminous_intro') === '1' && !document.getElementById('svShowcaseOuter')) {
       shouldPlayLoader = false;
@@ -28,7 +29,7 @@
 
   if (loader && shouldPlayLoader && !prefersReducedMotion) {
     try { sessionStorage.setItem('shivam_luminous_intro', '1'); } catch (_) {}
-    const duration = 1350;
+    const duration = 520;
     const start = performance.now();
 
     function tickLoader(now) {
@@ -45,12 +46,12 @@
       if (t < 1) {
         requestAnimationFrame(tickLoader);
       } else {
-        setTimeout(finishLoader, 150);
+        setTimeout(finishLoader, 80);
       }
     }
     requestAnimationFrame(tickLoader);
   } else {
-    if (loader) loader.style.transition = 'none';
+    if (loader) loader.style.display = 'none';
     finishLoader();
   }
 
@@ -858,7 +859,7 @@
           : '<span class="sv-client-views">' + countLabel + '</span>';
         const accentClass = 'sv-client-card--' + (p.accent || 'violet');
         const photoHtml = p.avatar
-          ? '<img class="sv-client-photo" src="' + escapeAttr(p.avatar) + '" alt="' + escapeAttr(p.name) + '" loading="lazy">'
+          ? '<img class="sv-client-photo" src="' + escapeAttr(p.avatar) + '" alt="' + escapeAttr(p.name) + '" width="1024" height="1024" loading="lazy" decoding="async">'
           : '<div class="sv-client-photo-fallback">' + escapeAttr(p.initials || p.name.slice(0, 2).toUpperCase()) + '</div>';
 
         return (
@@ -901,5 +902,49 @@
     e.preventDefault();
     openClientProfile(clientTrigger.getAttribute('data-client-id'));
   });
+
+  // --------------------------------------------------------------------------
+  // 14. Lazy Vimeo Iframe Hydration (Zero Third-Party Blocking on Initial Load)
+  // --------------------------------------------------------------------------
+  const heroIframe = document.querySelector('iframe[data-lazy-hero][data-src]');
+  if (heroIframe) {
+    let heroLoaded = false;
+    function hydrateHeroIframe() {
+      if (heroLoaded) return;
+      heroLoaded = true;
+      heroIframe.src = heroIframe.getAttribute('data-src');
+      heroIframe.removeAttribute('data-src');
+    }
+    ['pointerdown', 'scroll', 'keydown'].forEach(function (evt) {
+      window.addEventListener(evt, hydrateHeroIframe, { once: true, passive: true });
+    });
+    window.addEventListener('load', function () {
+      setTimeout(hydrateHeroIframe, 2800);
+    }, { once: true });
+  }
+
+  const lazyIframes = Array.from(document.querySelectorAll('iframe[data-src]:not([data-lazy-hero])'));
+  if (lazyIframes.length > 0) {
+    if ('IntersectionObserver' in window) {
+      const iframeIO = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (!entry.isIntersecting) return;
+          const el = entry.target;
+          const src = el.getAttribute('data-src');
+          if (src) {
+            el.src = src;
+            el.removeAttribute('data-src');
+          }
+          iframeIO.unobserve(el);
+        });
+      }, { rootMargin: '320px 0px' });
+      lazyIframes.forEach(function (el) { iframeIO.observe(el); });
+    } else {
+      lazyIframes.forEach(function (el) {
+        el.src = el.getAttribute('data-src');
+        el.removeAttribute('data-src');
+      });
+    }
+  }
 })();
 
