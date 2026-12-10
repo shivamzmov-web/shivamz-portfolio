@@ -3846,7 +3846,7 @@ a, button, .sv-client-card, .sv-panel-card, .sv-work-item, .sv-reel-frame {
 
   /* Manifesto tighter spacing */
   .sv-manifesto {
-    margin-top: 52px;
+    margin-top: 32px;
   }
 
   .sv-manifesto-statement {
@@ -3856,14 +3856,14 @@ a, button, .sv-client-card, .sv-panel-card, .sv-work-item, .sv-reel-frame {
 
   /* Compact 2-Column Aura Bento Grid on Mobile */
   .sv-aura-bento {
-    margin-top: 48px;
+    margin-top: 32px;
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 10px;
   }
 
   .sv-aura-card {
-    min-height: 205px;
-    padding: 16px 14px;
+    min-height: 146px;
+    padding: 15px 14px;
     border-radius: 20px;
   }
 
@@ -3880,17 +3880,17 @@ a, button, .sv-client-card, .sv-panel-card, .sv-work-item, .sv-reel-frame {
 
   .sv-aura-num {
     font-size: clamp(32px, 9.5vw, 44px);
-    margin-block: 12px 4px;
+    margin-block: 10px 4px;
   }
 
   .sv-aura-card h3 {
-    font-size: 15px;
-    margin-bottom: 5px;
+    font-size: 14.5px;
+    margin-bottom: 4px;
   }
 
   .sv-aura-card p {
     font-size: 12px;
-    line-height: 1.42;
+    line-height: 1.4;
   }
 
   /* Showcase card metadata sizing on mobile */
@@ -3934,6 +3934,12 @@ a, button, .sv-client-card, .sv-panel-card, .sv-work-item, .sv-reel-frame {
 
   .sv-client-meta {
     font-size: 11px;
+    flex-wrap: nowrap;
+  }
+
+  .sv-client-meta .sv-client-dot,
+  .sv-client-meta span:last-child {
+    display: none;
   }
 
   .sv-client-avatar {
@@ -3944,10 +3950,15 @@ a, button, .sv-client-card, .sv-panel-card, .sv-work-item, .sv-reel-frame {
   }
 
   /* Subpage Header & Horizontal Swipeable /work Filters */
+  .sv-page-hero {
+    padding-top: calc(76px + env(safe-area-inset-top));
+    padding-bottom: 24px;
+  }
+
   .sv-page-meta {
     flex-direction: column;
     align-items: flex-start;
-    gap: 14px;
+    gap: 12px;
   }
 
   .sv-filters {
@@ -4014,11 +4025,11 @@ a, button, .sv-client-card, .sv-panel-card, .sv-work-item, .sv-reel-frame {
     height: 24px;
   }
 
-  /* Footer Clearance so Floating Dock NEVER covers SHIVAM. wordmark */
+  /* Footer Clearance so Floating Dock NEVER covers SHIVAMZ. wordmark */
   .sv-footer {
-    margin-top: 72px;
-    padding-top: 48px;
-    padding-bottom: calc(82px + env(safe-area-inset-bottom));
+    margin-top: 64px;
+    padding-top: 44px;
+    padding-bottom: calc(98px + env(safe-area-inset-bottom));
   }
 
   .sv-footer-top {
